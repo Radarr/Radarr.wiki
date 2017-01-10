@@ -1,7 +1,7 @@
 ### Method 1: Upstart (Ubuntu based distros prior to 16.04)
 Using Upstart allows for more advanced features, such as start/stop and automatic restart if it crashes.
 
-**Create the NzbDrone Upstart config file**
+**Create the Radarr Upstart config file**
        
     sudoedit /etc/init/radarr.conf
 
