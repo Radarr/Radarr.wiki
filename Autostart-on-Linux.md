@@ -3,7 +3,7 @@ Using Upstart allows for more advanced features, such as start/stop and automati
 
 **Create the Radarr Upstart config file**
        
-    sudoedit /etc/init/radarr.conf
+    sudo edit /etc/init/radarr.conf
 
 **Paste in the following code, changing the username (right click if using terminal)**
 ```bash
