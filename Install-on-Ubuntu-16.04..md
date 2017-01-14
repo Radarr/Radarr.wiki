@@ -1,8 +1,8 @@
 # Install
 
-Install Mono Devel:
+Install requirements:
 
-    apt update && apt install mono-devel
+    apt update && apt install mono-devel curl mediainfo
 
 Change to the install directory. In this case, /opt.
 
