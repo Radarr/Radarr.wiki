@@ -1,4 +1,4 @@
-# Install
+### Debian/Ubuntu ###
 
 Install requirements:
 
@@ -39,24 +39,4 @@ Group=<service group>
  
 Type=simple
 ExecStart=/usr/bin/mono /opt/Radarr/Radarr.exe -nobrowser
-TimeoutStopSec=20
-KillMode=process
-Restart=on-failure
- 
-[Install]
-WantedBy=multi-user.target
-```
-
-Create the symlink.
-
-    systemctl enable radarr.service
-
-Start the service.
-
-    service radarr start
-
-Confirm the service is running.
-
-    service radarr status
-
-Navigate to http://ipaddress:7878
+TimeoutStopSec=
