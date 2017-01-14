@@ -59,4 +59,4 @@ Confirm the service is running.
 
     service radarr status
 
-Navigate to http://<ip address>:7878
+Navigate to http://ipaddress:7878
