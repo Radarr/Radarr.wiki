@@ -4,3 +4,4 @@ Welcome to the Radarr wiki!
 - [[Installation]]
 - [[Autostart on Linux]]
 - [[Docker container on Ubuntu 16.04 LTS]]
+- [Install on Debian 8 and Ubuntu 16.04](http://www.htpcguides.com/install-radarr-on-debian-8-jessie/)
