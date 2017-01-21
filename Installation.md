@@ -2,7 +2,7 @@
 
 Install requirements:
 
-    apt update && apt install mono-devel curl mediainfo
+    apt update && apt install libmono-cil-dev curl mediainfo
 
 Change to the install directory. In this case, /opt.
 
