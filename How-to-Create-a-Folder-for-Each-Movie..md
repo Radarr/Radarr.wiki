@@ -15,5 +15,6 @@ I used a program called [Files 2 Folder](http://skwire.dcmembers.com/fp/?page=fi
 # Linux
 
 ```sh
+cd /path/to/your/movies/files/
 find . -name "*.mkv" -exec sh -c 'mkdir "${1%.*}" ; mv "$1" "${1%.*}" ' _ {} \;
 ```
