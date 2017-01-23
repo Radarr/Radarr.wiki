@@ -18,6 +18,7 @@ Extract the tar file.
 
 ### Arch Linux ###
 Available in AUR:
+
     https://aur.archlinux.org/packages/radarr/
 
 # Autostart systemd
