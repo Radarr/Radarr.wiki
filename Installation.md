@@ -17,9 +17,8 @@ Extract the tar file.
     tar -xvzf Radarr.develop.0.2.0.99.linux.tar.gz
 
 ### Arch Linux ###
-Available in AUR:
-
-    https://aur.archlinux.org/packages/radarr/
+Available in AUR:  
+https://aur.archlinux.org/packages/radarr/
 
 # Autostart systemd
 
