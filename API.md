@@ -30,5 +30,5 @@ All requests made to the api endpoint require API Key authentication using the X
 - Command
 - Diskspace
 - History
-- Movie
+- [Movie](https://github.com/Radarr/Radarr/wiki/API:Movie)
 - System-Status
