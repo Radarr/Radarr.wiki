@@ -26,9 +26,9 @@ All requests made to the api endpoint require API Key authentication using the X
 
 ## Endpoints ##
 
-- Calendar
+- [Calendar](https://github.com/Radarr/Radarr/wiki/API:Calendar)
 - Command
-- Diskspace
-- History
+- [Diskspace](https://github.com/Radarr/Radarr/wiki/API:Diskspace)
+- [History](https://github.com/Radarr/Radarr/wiki/API:History)
 - [Movie](https://github.com/Radarr/Radarr/wiki/API:Movie)
-- System-Status
+- [System-Status](https://github.com/Radarr/Radarr/wiki/API:System-Status)
