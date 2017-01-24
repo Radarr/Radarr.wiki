@@ -30,5 +30,5 @@ All requests made to the api endpoint require API Key authentication using the X
 - Command
 - Diskspace
 - History
-- Movies
+- Movie
 - System-Status
