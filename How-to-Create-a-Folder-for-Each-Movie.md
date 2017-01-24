@@ -4,7 +4,7 @@ I used a program called [Files 2 Folder](http://skwire.dcmembers.com/fp/?page=fi
 
 1. Browse to your movie folder 
 
-2. Copy all files and right click to bring up the menu
+2. Select all files and right click to bring up the menu
 
 3. Press the files 2 folder option in the menu ![](https://i.imgur.com/Nda4kox.jpg)
 
