@@ -1,3 +1,5 @@
+I'm not sure if this is the best or correct way but it works for me.
+
 ```
 pkg update && pkg upgrade
 pkg install mono mediainfo sqlite3
