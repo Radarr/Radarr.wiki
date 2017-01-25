@@ -1,0 +1,11 @@
+`pkg update && pkg upgrade
+pkg install mono mediainfo sqlite3
+cd /usr/local/
+fetch https://github.com/Radarr/Radarr/releases/download/v0.2.0.210/Radarr.develop.0.2.0.210.linux.tar.gz
+tar -zxvf Radarr.develop.0.2.0.210.linux.tar.gz
+rm Radarr.develop.0.2.0.210.linux.tar.gz
+touch /etc/rc.d/radarr
+echo "/usr/local/bin/mono /usr/local/Radarr/Radarr.exe" >> /etc/rc.d/radarr
+chmod 555 /etc/rc.d/radarr
+restart your jail
+use your browser and navigate to jail_ip:7878`
