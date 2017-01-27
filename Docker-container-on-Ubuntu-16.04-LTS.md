@@ -27,7 +27,7 @@ After=docker.service
 [Service]
 Restart=always
 RestartSec=30
-ExecStart=/usr/bin/docker run --rm --name radarr -p 7878:7878 -e PUID=1000 -e PGID=1000 -e TZ=<YOURTIMEZONE> -v /<LOCALPATH>/radarr/config:/config -v /<LOCALPATH>/radarr/downloads:/downloads -v /<LOCALPATH>/movies:/movies linuxserver/radarr
+ExecStart=/usr/bin/docker run --rm --name radarr --network=host -e PUID=1000 -e PGID=1000 -e TZ=<YOURTIMEZONE> -v /<LOCALPATH>/radarr/config:/config -v /<LOCALPATH>/radarr/downloads:/downloads -v /<LOCALPATH>/movies:/movies linuxserver/radarr
 ExecStop=/usr/bin/docker stop radarr
 
 [Install]
