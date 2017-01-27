@@ -70,7 +70,7 @@ Output should be like this if it's running OK:
    Memory: 3.7M
       CPU: 46ms
    CGroup: /system.slice/docker-radarr.service
-           └─9946 /usr/bin/docker run --rm --name radarr -p 7878:7878 -e PUID=1000 -e PGID=1000 -e TZ=<YOURTIMEZONE> -v ...
+           └─9946 /usr/bin/docker run --rm --name radarr --network=host -e PUID=1000 -e PGID=1000 -e TZ=<YOURTIMEZONE> -v ...
 
 jan 16 00:30:01 server docker[9946]: -------------------------------------
 jan 16 00:30:01 server docker[9946]: User uid:    1000
