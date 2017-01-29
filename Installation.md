@@ -16,6 +16,14 @@ Extract the tar file.
 
     tar -xvzf Radarr.develop.0.2.0.99.linux.tar.gz
 
+### Fedora ###
+
+Install requirements:
+
+    dnf install mono-core mono-devel mono-locale-extras curl mediainfo
+
+Then follow the "Ubuntu/Debian instructions" and "Autostart systemd instructions" from there.
+
 ### Arch Linux ###
 Available in AUR:  
 https://aur.archlinux.org/packages/radarr/
