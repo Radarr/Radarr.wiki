@@ -2,15 +2,11 @@
 
 Create a new folder called Radarr in your desired installation location
 
-`Default Location = C:\ProgramData\Radarr`
+`Default Location = C:\ProgramData\Radarr\Bin`
 
-Place the contents of the .zip with in the folder.
+Place the contents of the .zip in the folder the folder.
 
-`After extraction = C:\ProgramData\Radarr\Radarr` 
-
-Rename the extracted folder to Bin
-
-`Example = C:\ProgramData\Radarr\Bin`
+`After extraction = C:\ProgramData\Radarr\Bin` 
 
 Once this is done open the folder
 
