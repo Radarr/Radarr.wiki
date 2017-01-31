@@ -212,8 +212,8 @@ Description=Radarr Daemon
 After=syslog.target network.target
 
 [Service]
-User=<service username>
-Group=<service group>
+User=username
+Group=group
 
 Type=simple
 ExecStart=<path to mono> <path to Radarr.exe> -nobrowser
