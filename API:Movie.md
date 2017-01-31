@@ -140,7 +140,6 @@ Adds a new movie to your collection
 NOTE: if you do not add the required params, then the movie addition wont function. Some of these without the others can indeed make a "movie". But it wont function properly in Radarr. 
 
 Required:
-`imdbId (int)`
 `title (string)`
 `qualityProfileId (int)`
 `titleSlug (string)`
