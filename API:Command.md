@@ -144,3 +144,8 @@ Instruct Radarr to rename all files in the provided movies.
 ##### Parameters ######
 
 `movieIds (int[])` (List of Movie IDs to rename)
+
+---
+
+### NetImportSync ###
+Instructs Radarr to search all lists for movies not yet added to Radarr.
