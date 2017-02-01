@@ -7,5 +7,8 @@ Welcome to the Radarr wiki!
 - [Install on Debian 8 and Ubuntu 16.04](http://www.htpcguides.com/install-radarr-on-debian-8-jessie/)
 - [[FreeNas jail with Autostart]]
 
+### Help ###
+- [[Unable to Import Existing Movies and Custom folder structures]]
+
 ### API ###
 - [[API]]
