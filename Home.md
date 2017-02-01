@@ -8,7 +8,7 @@ Welcome to the Radarr wiki!
 - [[FreeNas jail with Autostart]]
 
 ### Help ###
-- [[Unable to Import Existing Movies and Custom folder structures]]
+- [Unable to Import Existing Movies and Custom folder structures](https://github.com/Radarr/Radarr/wiki/Unable-to-Import-Existing-Movies-and--Custom-folder-structures)
 
 ### API ###
 - [[API]]
