@@ -10,7 +10,7 @@ Welcome to the Radarr wiki!
 ### Help ###
 - [Unable to Import Existing Movies and Custom folder structures](https://github.com/Radarr/Radarr/wiki/Unable-to-Import-Existing-Movies-and--Custom-folder-structures)
 - [How to Create a Folder for Each Movie](https://github.com/Radarr/Radarr/wiki/How-to-Create-a-Folder-for-Each-Movie)
-- [[Don't upgrade Docker container to develop or nightly]]
+- [[Docker Why not to use Develop or Nightly]]
 
 ### API ###
 - [[API]]
