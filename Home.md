@@ -9,6 +9,7 @@ Welcome to the Radarr wiki!
 
 ### Help ###
 - [Unable to Import Existing Movies and Custom folder structures](https://github.com/Radarr/Radarr/wiki/Unable-to-Import-Existing-Movies-and--Custom-folder-structures)
+- [How to Create a Folder for Each Movie](https://github.com/Radarr/Radarr/wiki/How-to-Create-a-Folder-for-Each-Movie)
 
 ### API ###
 - [[API]]
