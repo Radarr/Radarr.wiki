@@ -12,6 +12,8 @@ tar -zxvf Radarr.develop.0.2.0.210.linux.tar.gz
 rm Radarr.develop.0.2.0.210.linux.tar.gz
 echo "/usr/local/bin/mono /usr/local/Radarr/Radarr.exe" > /etc/rc.d/radarr
 chmod 555 /etc/rc.d/radarr
+#this is needed for updates within Radarr
+ln -s /usr/local/bin/mono /bin
 
 restart your jail
 use your browser and navigate to jail_ip:7878
