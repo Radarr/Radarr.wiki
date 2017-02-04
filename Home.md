@@ -12,5 +12,6 @@ Welcome to the Radarr wiki!
 - [How to Create a Folder for Each Movie](https://github.com/Radarr/Radarr/wiki/How-to-Create-a-Folder-for-Each-Movie)
 - [Docker Why not to use Develop or Nightly](https://github.com/Radarr/Radarr/wiki/Docker---Why-not-to-use-Develop-or-Nightly)
 
-### API ###
+### Misc ###
 - [[API]]
+- [Custom Post-Processing-Scripts](https://github.com/Radarr/Radarr/wiki/Custom-Post-Processing-Scripts)
