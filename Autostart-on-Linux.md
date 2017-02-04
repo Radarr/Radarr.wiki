@@ -206,7 +206,6 @@ Modern Linux systems have been updated to use the new systemd standard.  The met
 
 Be sure to modify the user, group, mono path and install directory.
 ```bash
-cat > radarr.service << EOF
 [Unit]
 Description=Radarr Daemon
 After=syslog.target network.target
@@ -223,7 +222,6 @@ Restart=on-failure
 
 [Install]
 WantedBy=multi-user.target
-EOF
 ```
 
 **Move the file to your systemd system directory**
