@@ -14,4 +14,4 @@ Welcome to the Radarr wiki!
 
 ### Misc ###
 - [[API]]
-- [Custom Post-Processing-Scripts](https://github.com/Radarr/Radarr/wiki/Custom-Post-Processing-Scripts)
+- [Custom Post-Processing Scripts](https://github.com/Radarr/Radarr/wiki/Custom-Post-Processing-Scripts)
