@@ -70,7 +70,7 @@ else
 fi
 ORIGFILESIZE=$(stat -c%s "$LINKPATH")
 PERMFILESIZE=$(stat -c%s "$PERMPATH")
-#env > /opt/radarr/Logs/env.log
+
 sleep 30
 while [ $PERMFILESIZE != $ORIGFILESIZE ]
 do
