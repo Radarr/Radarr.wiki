@@ -1,4 +1,4 @@
-### Why can't I add a new show to Radarr, its on TMDb? ###
+### Why can't I add a new movie to Radarr, its on TMDb? ###
 
 Radarr uses themoviedb.org for movie information and for images (fanart, banners, images) and there are two reasons why you may not be able to add it:
 
