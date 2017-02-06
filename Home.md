@@ -8,6 +8,7 @@ Welcome to the Radarr wiki!
 - [[FreeNas jail with Autostart]]
 
 ### Help ###
+- [[FAQ]]
 - [Unable to Import Existing Movies and Custom folder structures](https://github.com/Radarr/Radarr/wiki/Unable-to-Import-Existing-Movies-and--Custom-folder-structures)
 - [How to Create a Folder for Each Movie](https://github.com/Radarr/Radarr/wiki/How-to-Create-a-Folder-for-Each-Movie)
 - [Docker Why not to use Develop or Nightly](https://github.com/Radarr/Radarr/wiki/Docker---Why-not-to-use-Develop-or-Nightly)
