@@ -15,4 +15,5 @@ Welcome to the Radarr wiki!
 
 ### Misc ###
 - [[API]]
+- [[Mass-Delete-via-API]]
 - [Custom Post-Processing Scripts](https://github.com/Radarr/Radarr/wiki/Custom-Post-Processing-Scripts)
