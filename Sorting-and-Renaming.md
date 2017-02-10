@@ -27,49 +27,49 @@ Once a file has passed all those checks it is imported,  if there is an existing
 
 ## Rename Options ##
 
-{Series Title}
-{Series CleanTitle}
-{Episode}
-{Episode}
-{Movie Title}
-{Movie CleanTitle}
-{Movie Title The}
-{Edition Tags}
-{Release Year}
-{IMDb Id}
-{Season}
-{Air Date}
-{Air Date}
-{Episode Title}
-{Episode CleanTitle}
-{Original Title}
-{Original Filename}
-{Release Group}
-{Original Title}
-{Original Filename}
-//{IMDb Id}
-{Release Group}
-{Quality Full}
-{Quality Title}
-{Quality Proper}
-{Quality Real}
-{Quality Full}
-{Quality Title}
-{Quality Proper}
-{Quality Real}
-{MediaInfo Video}
-{MediaInfo VideoCodec}
-{MediaInfo VideoBitDepth}
-{MediaInfo Audio}
-{MediaInfo AudioCodec}
-{MediaInfo AudioChannels}
-{MediaInfo Simple}
-{MediaInfo Full}
-{MediaInfo Video}
-{MediaInfo VideoCodec}
-{MediaInfo VideoBitDepth}
-{MediaInfo Audio}
-{MediaInfo AudioCodec}
-{MediaInfo AudioChannels}
-{MediaInfo Simple}
-{MediaInfo Full}
+* {Series Title}
+* {Series CleanTitle}
+* {Episode}
+* {Episode}
+* {Movie Title}
+* {Movie CleanTitle}
+* {Movie Title The}
+* {Edition Tags}
+* {Release Year}
+* {IMDb Id}
+* {Season}
+* {Air Date}
+* {Air Date}
+* {Episode Title}
+* {Episode CleanTitle}
+* {Original Title}
+* {Original Filename}
+* {Release Group}
+* {Original Title}
+* {Original Filename}
+* //{IMDb Id}
+* {Release Group}
+* {Quality Full}
+* {Quality Title}
+* {Quality Proper}
+* {Quality Real}
+* {Quality Full}
+* {Quality Title}
+* {Quality Proper}
+* {Quality Real}
+* {MediaInfo Video}
+* {MediaInfo VideoCodec}
+* {MediaInfo VideoBitDepth}
+* {MediaInfo Audio}
+* {MediaInfo AudioCodec}
+* {MediaInfo AudioChannels}
+* {MediaInfo Simple}
+* {MediaInfo Full}
+* {MediaInfo Video}
+* {MediaInfo VideoCodec}
+* {MediaInfo VideoBitDepth}
+* {MediaInfo Audio}
+* {MediaInfo AudioCodec}
+* {MediaInfo AudioChannels}
+* {MediaInfo Simple}
+* {MediaInfo Full}
