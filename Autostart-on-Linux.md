@@ -266,4 +266,5 @@ autostart=true
 autorestart=true
 stderr_logfile=/var/log/supervisor/radarr.err.log
 stdout_logfile=/var/log/supervisor/radarr.out.log
-user=<username>```
+user=<username>
+```
