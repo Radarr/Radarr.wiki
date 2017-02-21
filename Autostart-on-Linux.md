@@ -256,3 +256,14 @@ If Radarr does not restart after an update, add the following to your systemd se
 
 ### FreeBSD/FreeNAS ###
 https://raw.github.com/tofagerl/freedrone/master/nzbdrone
+
+### Supervisor ###
+
+```
+[program:Radarr]
+command=/usr/bin/mono --verbose /path/to/Radarr.exe -nobrowser
+autostart=true
+autorestart=true
+stderr_logfile=/var/log/supervisor/radarr.err.log
+stdout_logfile=/var/log/supervisor/radarr.out.log
+user=<username>```
