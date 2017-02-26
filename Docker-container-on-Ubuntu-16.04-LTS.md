@@ -146,5 +146,5 @@ sudo docker ps -a -f status=exited -q | xargs -r sudo docker rm
 sudo docker images --no-trunc -q -f dangling=true | xargs -r sudo docker rmi
 
 # Remove dangling volumes
-sudo docker volume ls -qf dangling=true | xargs -r docker volume rm
+sudo docker volume ls -qf dangling=true | xargs -r sudo docker volume rm
 ```
