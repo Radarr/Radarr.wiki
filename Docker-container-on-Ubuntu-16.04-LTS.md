@@ -46,7 +46,7 @@ ExecStop=/usr/bin/docker stop radarr
 WantedBy=multi-user.target
 ```
 
-Save the file using keyboard combo `Ctrl+o`, exit with `Ctrl+x` and set permissions using the command:
+Save the file using keyboard combo <kbd>Ctrl</kbd>+<kbd>o</kbd>, exit with <kbd>Ctrl</kbd>+<kbd>x</kbd> and set permissions using the command:
 
 ```bash
 sudo chmod 644 /etc/systemd/system/docker-radarr.service
