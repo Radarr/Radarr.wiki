@@ -1,0 +1,29 @@
+# Well you installed Radarr and now what?
+
+## Folder Structure and Root Folders
+
+* You need to set up Root Folders before anything else after you get Radarr running. You can do this by going to Add movies and Searching for any movie. Choose Add a different Path to configure your folders.
+
+![Add a Root Folder](http://i.imgur.com/Qw0yKPj.png)
+
+* Currently we only support movies in a **specific folder structure**:
+  * **Valid Path**: `/path/to/movies/A Clockwork Orange (1971)/A Clockwork Orange (1971).mkv`
+  * **Valid Path**: `/path/to/movies/A Clockwork Orange (1971)/A Clockwork Orange (1971).mkv`
+  * **Invalid Path**: `/path/to/movies/A Clockwork Orange (1971).mkv` _Planned to be supported_
+  * **Invalid Path**: `/path/to/movies/C/A Clockwork Orange (1971)/A Clockwork Orange (1971).mkv`
+  * **Invalid Path**: `/path/to/movies/R/A Clockwork Orange (1971)/A Clockwork Orange (1971).mkv`
+  
+* Folder renaming isn't working. _Planned to be supported_
+
+* Subtitles and other files aren't moved with the movie. _Planned to be supported_
+
+## Indexers
+
+* We suggest if you aren't using any of the built in indexers OR want to use public trackers to try out Jackett, which supports over 150 public and private trackers out of the box. More information can be found over at their [GitHub Project](https://github.com/Jackett/Jackett).
+
+* Cardigann is currently NOT supported by Radarr and won't be until they fix this issue [cardigann/#327](https://github.com/cardigann/cardigann/issues/327). Use (above) Jackett instead.
+
+## Misc
+
+* We use [The MovieDB](https://www.themoviedb.org) for gathering information. Sometimes a movie in IMDb is not TMDb, please help by contributing to TMDb and the movie will then show up in Radarr Movie Look up.
+  * Additional ways to help are to correct any errors you may see, or add additional titles to movies.
