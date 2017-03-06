@@ -1,1 +1,1 @@
-Common problems:
+* Every update or odd ui issue *should* be followed by a clearing of cache and cookies for the domain(s) in question.
