@@ -4,6 +4,7 @@
 * [[Common Problems]]
 * [[FAQ]]
 * [Discord](https://discord.gg/AD3UP37)
+* [Reddit](https://www.reddit.com/r/radarr)
 
 ## Folder Structure and Root Folders
 
