@@ -1,1 +1,2 @@
-* Every update or odd ui issue *should* be followed by a clearing of cache and cookies for the domain(s) in question.
+### Weird UI Issues ###
+* If you experience any weird UI issues like Movies page not listing or a certain view/sort not working, try viewing in Incognito mode. If that fixes it, clear your browser cache and cookies for your specific ip/domain.
