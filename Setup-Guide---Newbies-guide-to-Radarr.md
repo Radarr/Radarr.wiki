@@ -1,8 +1,8 @@
 # Well you installed Radarr and now what?
 
 ## Help ##
-* [Common-Problems]
-* [FAQ]
+* [[Common Problems]]
+* [[FAQ]]
 
 ## Folder Structure and Root Folders
 
