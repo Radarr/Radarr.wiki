@@ -3,6 +3,7 @@
 ## Help ##
 * [[Common Problems]]
 * [[FAQ]]
+* [Discord](https://discord.gg/AD3UP37)
 
 ## Folder Structure and Root Folders
 
