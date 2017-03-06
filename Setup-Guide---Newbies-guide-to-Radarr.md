@@ -14,7 +14,6 @@
 
 * Currently we only support movies in a **specific folder structure**:
   * **Valid Path**: `/path/to/movies/A Clockwork Orange (1971)/A Clockwork Orange (1971).mkv`
-  * **Valid Path**: `/path/to/movies/A Clockwork Orange (1971)/A Clockwork Orange (1971).mkv`
   * **Invalid Path**: `/path/to/movies/A Clockwork Orange (1971).mkv` _Planned to be supported_
   * **Invalid Path**: `/path/to/movies/C/A Clockwork Orange (1971)/A Clockwork Orange (1971).mkv`
   * **Invalid Path**: `/path/to/movies/R/A Clockwork Orange (1971)/A Clockwork Orange (1971).mkv`
