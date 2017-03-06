@@ -1,5 +1,9 @@
 # Well you installed Radarr and now what?
 
+## Help ##
+* [Common-Problems]
+* [FAQ]
+
 ## Folder Structure and Root Folders
 
 * You need to set up Root Folders before anything else after you get Radarr running. You can do this by going to Add movies and Searching for any movie. Choose Add a different Path to configure your folders.
