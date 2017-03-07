@@ -1,10 +1,15 @@
-# Well you installed Radarr and now what?
-
-## Help ##
+# Help #
 * [[Common Problems]]
 * [[FAQ]]
 * [Discord](https://discord.gg/AD3UP37)
 * [Reddit](https://www.reddit.com/r/radarr)
+
+# Settings #
+
+## Indexers
+**
+Restrictions
+![Restrictions](http://i.imgur.com/lQobpKn.jpg)
 
 ## Folder Structure and Root Folders
 
