@@ -2,7 +2,7 @@ Welcome to the Radarr wiki!
 
 ### Getting Started ###
 - [[Installation]]
-- [Setup Guide - Newbies guide to Radarr](https://github.com/Radarr/Radarr/wiki/Setup-Guide---Newbies-guide-to-Radarr)
+- [[Setup Guide - Newbies guide to Radarr]]
 - [[Autostart on Linux]]
 - [[Docker container on Ubuntu 16.04 LTS]]
 - [Install on Debian 8 and Ubuntu 16.04](http://www.htpcguides.com/install-radarr-on-debian-8-jessie/)
