@@ -6,11 +6,16 @@
 
 # Settings #
 
+## Profiles
+**Preferred Tags**
+If you'd like to give a little more weight to a release without *requiring* it, this setting in each specific profile is for you. For example, you might *prefer* releases with `TrueHD` or `DTS-HD` to get the best audio, but it is okay to grab a release that doesn't have this support.
+![Preferred Tags](http://i.imgur.com/RkmtHib.png)
+
 ## Media Management
 **Movie Naming**
 Perhaps you don't like the default movie file and folder naming format. This is where you can change that, except at the time this article was written, folder name changes aren't supported. The default movie file name is `{Movie Title} {(Release Year)}`, but personally I prefer `{Movie CleanTitle} {(Edition Tags)} {(Release Year)} {[Quality Title]}`.
-
 ![Movie Naming](http://i.imgur.com/tcpoQN0.png)
+
 ## Indexers
 **Restrictions**
 
