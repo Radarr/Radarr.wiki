@@ -6,11 +6,16 @@
 
 # Settings #
 
+## Media Management
+**Movie Naming**
+Perhaps you don't like the default movie file and folder naming format. This is where you can change that, except at the time this article was written, folder name changes aren't supported. The default movie file name is `{Movie Title} {(Release Year)}`, but personally I prefer `{Movie CleanTitle} {(Edition Tags)} {(Release Year)} {[Quality Title]}`.
+
+![Movie Naming](http://i.imgur.com/tcpoQN0.png)
 ## Indexers
 **Restrictions**
 
 Maybe you want to make sure everything you get is either `(h|x)264`, `(h|x)265` or a `Remux`. Perhaps you think `YIFY` is low quality and never want one of their releases. Maybe you don't want to accidentally get a `3D` movie. The **Restrictions** area of Indexer settings is where you can configure this.
-![Restrictions](http://i.imgur.com/lQobpKn.jpg)
+![Restrictions](http://i.imgur.com/lQobpKn.png)
 
 ## Folder Structure and Root Folders
 
