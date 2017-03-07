@@ -11,3 +11,6 @@
 ### Movie Files Not in Folders ###
 * Currently, Radarr requires that each movie be in a folder. The format should be something like `./Movie Title (Year)/` to facilitate correct identification during import. Further, having the quality in the filename is also useful like `Movie Title (Year) [Quality-Resolution].ext` so that during import the correct quality will be matched. A useful tool for making these changes to your collection is [filebot](http://www.filebot.net/#download) which has paid version in both the Apple and Windows stores, but can be found for free on their [SourceForge](https://sourceforge.net/projects/filebot/files/latest/download) site. It has both a GUI and CLI, so you can use whatever you're comfortable with.
 * This limitation is a known source of concern and a [feature request](http://feathub.com/Radarr/Radarr/+29) exists to enable the option to *not* use a folder for each movie.
+
+### Movie Folders Named Incorrectly ###
+* Even if your movies are in folders already, the folders may not be named correctly. The folder name should be `Movie (Year)`, having the title and year in the folder's name is critical right now.
