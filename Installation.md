@@ -1,9 +1,9 @@
 ### Windows ###
 
-* Extract the ZIP archive somewhere.
+* Download the desired [release](https://github.com/Radarr/Radarr/releases) and extract the *.zip* anywhere.
 * Run `Radarr.exe` once.
-* Create a new folder called Bin in `C:\ProgramData\Radarr\Bin`
-* Copy all the contents of the extracted archive into the Bin folder.
+* Create a new folder called `Bin` in `C:\ProgramData\Radarr\`
+* Copy the contents of the *.zip* into the Bin folder.
 * Run `ServiceInstall.exe`
 
 Radarr should now be installed as a service and auto started, check it is running by Navigating to <http://localhost:7878>. If the web-ui opens and works, installation is complete. If nothing happens, open Task Manager to the services tab, find Radarr, right click and choose "Start"
