@@ -8,6 +8,8 @@
 
 Radarr should now be installed as a service and auto started, check it is running by Navigating to <http://localhost:7878>. If the web-ui opens and works, installation is complete. If nothing happens, open Task Manager to the services tab, find Radarr, right click and choose "Start"
 
+Don't forget to use UNC paths like `//Server/Share` instead of mapped network drives like `M:\Movies`.
+
 ### Debian/Ubuntu ###
 
 Install dependencies:
