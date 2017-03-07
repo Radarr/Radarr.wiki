@@ -7,8 +7,7 @@
 # Settings #
 
 ## Indexers
-**
-Restrictions
+**Restrictions
 ![Restrictions](http://i.imgur.com/lQobpKn.jpg)
 
 ## Folder Structure and Root Folders
