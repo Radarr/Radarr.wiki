@@ -1,4 +1,5 @@
 ## Installing Docker
+Start by getting Docker installed and working on your operating system of choice. There is no reason to go over that here since it is well documented at Docker's own site (and on FreeBSD's wiki). Once it is working, you'll be ready to move on.
 * [Get Started with Docker for Windows](https://docs.docker.com/docker-for-windows/)
 * [Get Docker for Ubuntu](https://docs.docker.com/engine/installation/linux/ubuntu/)
 * [Get Docker for Fedora](https://docs.docker.com/engine/installation/linux/fedora/)
