@@ -16,6 +16,8 @@ In order for your existing movies to be picked up by Radarr we require you to ha
 
 `X:\Movies\A-D\A Clockwork Orange (1971)\A Clockwork Orange (1971).mkv`
 
+One downside to this structure is that you'll need to manually manage each movie you add, configuring its base directory by hand. The same would be true if a genre or rating structure were used.
+
 To wrap it all up, as long as you have a root folder and within each root folder the movies have their own folder you'll be able to import into Radarr.
 
 Please refer to [this wiki article](https://github.com/Radarr/Radarr/wiki/How-to-Create-a-Folder-for-Each-Movie) on how to automate moving the movies into their own folder.
