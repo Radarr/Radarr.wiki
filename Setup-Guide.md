@@ -17,6 +17,10 @@ Perhaps you don't like the default movie file and folder naming format. This is 
 Maybe you want to make sure everything you get is either `(h|x)264`, `(h|x)265` or a `Remux`. Perhaps you think `YIFY` is low quality and never want one of their releases. Maybe you don't want to accidentally get a `3D` movie. The **Restrictions** area of Indexer settings is where you can configure this.
 ![Restrictions](http://i.imgur.com/lQobpKn.png)
 
+* For torrent indexers, [Jackett](https://github.com/Jackett/Jackett) is an excellent solution because it provides both RSS and search for a huge number of both public and private trackers. Radarr has built in support for a small number of torrent indexers, but some of them may not allow searching.
+
+* Cardigann is currently NOT supported by Radarr and won't be until they fix this issue [cardigann/#327](https://github.com/cardigann/cardigann/issues/327).
+
 ## Folder Structure and Root Folders
 
 * You need to set up Root Folders before anything else after you get Radarr running. You can do this by going to Add movies and Searching for any movie. Choose Add a different Path to configure your folders.
@@ -32,13 +36,6 @@ Maybe you want to make sure everything you get is either `(h|x)264`, `(h|x)265` 
 * Folder renaming isn't working. _Planned to be supported_
 
 * Subtitles and other files aren't moved with the movie. _Planned to be supported_
-
-## Indexers
-
-* We suggest if you aren't using any of the built in indexers OR want to use public trackers to try out Jackett, which supports over 150 public and private trackers out of the box. More information can be found over at their [GitHub Project](https://github.com/Jackett/Jackett).
-
-* Cardigann is currently NOT supported by Radarr and won't be until they fix this issue [cardigann/#327](https://github.com/cardigann/cardigann/issues/327). Use (above) Jackett instead.
-
 ## Misc
 
 * We use [The MovieDB](https://www.themoviedb.org) for gathering information. Sometimes a movie in IMDb is not TMDb, please help by contributing to TMDb and the movie will then show up in Radarr Movie Look up.
