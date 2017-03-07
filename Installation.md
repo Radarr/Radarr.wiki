@@ -35,7 +35,8 @@ Now proceed to **Set up Radarr**
 ### Arch Linux ###
 
 [Radarr AUR package](https://aur.archlinux.org/packages/radarr/)
-`pacaur -S radarr`
+
+    pacaur -S radarr
 
 --
 
