@@ -29,7 +29,7 @@ WantedBy=multi-user.target
     systemctl start radarr.service
 
 ### Check Radarr Status
-    0 ✓ user@server ~ $ sudo systemctl status radarr
+    $ sudo systemctl status radarr
     ● radarr.service - Radarr Service
        Loaded: loaded (/usr/lib/systemd/system/radarr.service; enabled; vendor preset: disabled)
        Active: active (running) since Tue 2017-03-07 10:23:44 PST; 5min ago
