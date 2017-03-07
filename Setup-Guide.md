@@ -7,7 +7,8 @@
 # Settings #
 
 ## Indexers
-**Restrictions
+**Restrictions**
+Maybe you want to make sure everything you get is either `[h|x]264`, `[h|x]265` or a `Remux`. Perhaps you think `YIFY` is low quality and never want one of their releases. Maybe you don't want to accidentally get a `3D` movie. The **Restrictions** area of Indexer settings is where you can configure this.
 ![Restrictions](http://i.imgur.com/lQobpKn.jpg)
 
 ## Folder Structure and Root Folders
