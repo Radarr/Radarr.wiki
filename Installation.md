@@ -34,8 +34,8 @@ Now proceed to **Set up Radarr**
 
 ### Arch Linux ###
 
-Available in AUR:  
-https://aur.archlinux.org/packages/radarr/
+[Radarr AUR package](https://aur.archlinux.org/packages/radarr/)
+`pacaur -S radarr`
 
 --
 
