@@ -16,8 +16,6 @@ Install dependencies:
 
 Now proceed to **Set up Radarr**
 
---
-
 ### Fedora ###
 
 Install dependencies:
@@ -26,15 +24,11 @@ Install dependencies:
 
 Now proceed to **Set up Radarr**
 
---
-
 ### Arch Linux ###
 
 [Radarr AUR package](https://aur.archlinux.org/packages/radarr/)
 
     pacaur -S radarr
-
---
 
 ### Set up Radarr ###
 
