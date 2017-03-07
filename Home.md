@@ -11,7 +11,6 @@ Welcome to the Radarr wiki!
 ### Help ###
 - [[Common Problems]]
 - [[FAQ]]
-- [Docker Why not to use Develop or Nightly](https://github.com/Radarr/Radarr/wiki/Docker---Why-not-to-use-Develop-or-Nightly)
 
 ### Misc ###
 - [[API]]
