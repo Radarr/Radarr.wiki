@@ -21,7 +21,7 @@ Requires=docker.service
 After=docker.service
 
 [Service]
-Restart=on-failure
+Restart=always
 RestartSec=30
 
 ExecStart=/usr/bin/docker run --rm \
