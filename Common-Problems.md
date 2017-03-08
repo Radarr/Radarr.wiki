@@ -1,5 +1,6 @@
 ## Movie Added, But Not Searched
-* Neither Radarr nor Sonarr *actively* search for missing movies automatically. Instead, a periodic query of new posts is made to all indexers configured for RSS. When a wanted or cutoff unmet movie shows up in that list, it gets downloaded. This means that until a movie is posted (or reposted), it won't get downloaded. If you're adding a movie that you want now, the best option is to click the "Add and Search for movie" button, it looks like a magnifying glass. You can also go to the page for a movie you've added and click the magnifying glass "Search" button or use the Wanted view to search for Missing or Cutoff Unmet movies.
+* Neither Radarr nor Sonarr *actively* search for missing movies automatically. Instead, a periodic query of new posts is made to all indexers configured for RSS. When a wanted or cutoff unmet movie shows up in that list, it gets downloaded. This means that until a movie is posted (or reposted), it won't get downloaded.
+* If you're adding a movie that you want now, the best option is to click the "Add and Search for movie" button, it looks like a magnifying glass. You can also go to the page for a movie you've added and click the magnifying glass "Search" button or use the Wanted view to search for Missing or Cutoff Unmet movies.
 
 ![Add and Search for movie](http://i.imgur.com/oaJtwAg.png)
 ![Wanted Missing Cutoff Unmet](http://i.imgur.com/j4hRMBA.png)
@@ -40,8 +41,8 @@
 ## Finding Cookies
 Some sites cannot be logged into automatically and require you to login manually then give the cookies to Radarr to work.  This page describes how you do that.
 
-**Chrome**
+* Chrome
 ![Chrome cookies](http://i.imgur.com/cpm31SO.png)
 
-**Firefox**
+* Firefox
 ![Firefox cookies](http://i.imgur.com/lI4pNfP.png)
