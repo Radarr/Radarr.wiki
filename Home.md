@@ -5,8 +5,6 @@ Welcome to the Radarr wiki!
 - [[Setup Guide]]
 - [[Docker]]
 - [[Autostart on Linux]]
-- [Install on Debian 8 and Ubuntu 16.04](http://www.htpcguides.com/install-radarr-on-debian-8-jessie/)
-- [[FreeNas jail with Autostart]]
 
 ### Help ###
 - [[Common Problems]]
