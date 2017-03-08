@@ -83,7 +83,7 @@ jan 16 00:30:01 server docker[9946]: [services.d] starting services
 jan 16 00:30:01 server docker[9946]: [services.d] done.
 ```
 
-Try going to <http://your-ip-address:7878> in your browser.
+Try going to <http://localhost:7878> (if running locally) or <http://ip.address:7878> in your browser.
 
 ## Stopping
 
