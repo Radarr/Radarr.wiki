@@ -16,7 +16,7 @@ Install dependencies:
 
     apt update && apt install libmono-cil-dev curl mediainfo
 
-Now proceed to [Manually Install Radarr](/Radarr/Radarr/wiki/Installation#manually-install-radarr) or use [Install on Debian 8 and Ubuntu 16.04](http://www.htpcguides.com/install-radarr-on-debian-8-jessie/)
+Now proceed to [Manually Install Radarr](/Radarr/Radarr/wiki/Installation#manually-install-radarr) or use [Install on Debian 8 and Ubuntu 16.04](http://www.htpcguides.com/install-radarr-on-debian-8-jessie/).
 
 ### Fedora ###
 
@@ -24,7 +24,7 @@ Install dependencies:
 
     dnf install mono-core mono-devel mono-locale-extras curl mediainfo
 
-Now proceed to [Manually Install Radarr](/Radarr/Radarr/wiki/Installation#manually-install-radarr)
+Now proceed to [Manually Install Radarr](/Radarr/Radarr/wiki/Installation#manually-install-radarr).
 
 ### Arch Linux ###
 
