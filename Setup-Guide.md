@@ -15,7 +15,7 @@ If you'd like to give a little more weight to a release without *requiring* it, 
 ## Media Management
 **Movie Naming**
 
-Perhaps you don't like the default movie file and folder naming format. This is where you can change that, except at the time this article was written, folder name changes aren't supported. The default movie file name is `{Movie Title} {(Release Year)}`, but personally I prefer `{Movie CleanTitle} {(Edition Tags)} {(Release Year)} {[Quality Title]}`.
+Perhaps you don't like the default movie file and folder naming format. This is where you can change that, except at the time this article was written, folder name changes aren't supported. The default movie file name is `{Movie Title} {(Release Year)}`, but personally I prefer `{Movie CleanTitle} {(Edition Tags)} {(Release Year)} {[Quality Title]}`. The [[Sorting and Renaming]] article has more useful details for this setting.
 ![Movie Naming](http://i.imgur.com/tcpoQN0.png)
 
 ## Indexers
