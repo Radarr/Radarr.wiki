@@ -89,14 +89,14 @@ Optional:
 
 ---
 
-### MovieSearch ###
+### MoviesSearch ###
 Search for one or more movies
 
 ##### Parameters ######
 
 Required:
 
-`episodeIds (int[])` - one or more episodeIds in an array
+`movieIds (int[])` - one or more episodeIds in an array
 __Not 100% sure on this command variable__
 
 ---
