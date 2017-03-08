@@ -1,6 +1,6 @@
 Radarr supports importing various lists of movies into your collection and can optionally add them to your monitored movies.
 
-Be sure to mouseover the **?** icon on each setup page to get help on the required information.
+Be sure to mouseover the **?** icon on each Add List page to get help on the required information.
 
 ##CouchPotatoImport
 
