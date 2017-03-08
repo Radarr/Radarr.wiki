@@ -4,9 +4,11 @@ Be sure to mouseover the **?** icon on each setup page to get help on the requir
 
 ##CouchPotatoImport
 
-Supports importing a wanted list from a running CouchPotato instance. 
+Supports importing a wanted list and/or the entire "Manage" movie list from a running CouchPotato instance. 
 
 The API key can be found in Settings > General > Show Advanced Settings
+
+Turning off "Only Wanted" imports both the Wanted list and everything in the "Manage" list in CouchPotato.
 
 ##RSSImport
 
