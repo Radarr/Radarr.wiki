@@ -26,7 +26,7 @@
 * Examples that won't work:
   * Single folder: `/mnt/Kid Movies/Frozen (2013) [Bluray-1080p].mkv`
   * At this time, movies simply have to be in a folder named after the movie. There is no way around this until development work is done to add this feature.
-* The [[How to Create a Folder for Each Movie]] is a great source for making sure your file and folder structure will work great.
+* The [[Create a Folder for Each Movie]] is a great source for making sure your file and folder structure will work great.
 
 ## Finding Cookies
 Some sites cannot be logged into automatically and require you to login manually then give the cookies to Radarr to work.  This page describes how you do that.
