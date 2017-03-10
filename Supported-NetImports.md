@@ -6,7 +6,7 @@ Be sure to mouseover the **?** icon on each Add List page to get help on the req
 
 Supports importing a wanted list and (optionally) the entire "Manage" movie list from a running CouchPotato instance. 
 
-The API key can be found in Settings > General > Show Advanced Settings
+The API key can be found in Couchpotato under Settings > General > Show Advanced Settings
 
 Turning off "Only Wanted" imports both the Wanted list and everything in the "Manage" list in CouchPotato.
 
