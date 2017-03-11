@@ -101,7 +101,7 @@ __Not 100% sure on this command variable__
 
 ---
 
-### DownloadedMovieScan ###
+### DownloadedMoviesScan ###
 Instruct Radarr to scan the DroneFactoryFolder or a folder defined by the path variable.    
 Each file and folder in the DroneFactoryFolder is interpreted as separate download.   
 
