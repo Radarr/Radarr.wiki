@@ -15,7 +15,7 @@ User=user
 Group=group
 
 Type=simple
-ExecStart=/usr/bin/mono --debug /usr/lib/radarr/Radarr.exe -nobrowser
+ExecStart=/usr/bin/mono --debug /usr/lib/radarr/Radarr.exe --nobrowser
 TimeoutStopSec=20
 KillMode=process
 Restart=always
