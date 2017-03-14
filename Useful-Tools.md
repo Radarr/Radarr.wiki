@@ -6,3 +6,6 @@
 
 ## Pulsarr
 A browser extension (currently [Chrome](https://chrome.google.com/webstore/detail/pulsarr/dcildkalkckjjdfpgagmnbbfooogopkd)) for adding movies to Radarr while browsing IMDB. The project is at [github/roboticsound/Pulsarr](https://github.com/roboticsound/Pulsarr).
+
+## DB Browser for SQLite
+ Open the `nzbdrone.db` which can be found in the [[AppData Directory]] using [DB Browser for SQLite](http://sqlitebrowser.org/).
