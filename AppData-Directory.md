@@ -1,5 +1,7 @@
-Radarr's AppData folder contains the the databases for logs and general app information (movies, history, most settings), log files and the config file that contains settings required to start the web server. This path is listed on the System Status page in Radarr, but if you are unable to access it, here are some common locations for it:
+Radarr's AppData folder contains the databases (`nzbdrone.db` and `logs.db`), logs (`logs/`) and web server config (`config.xml`). The path is listed on the System -> Status page in Radarr, but some common locations can be found below.
 
+
+for logs and general app information (movies, history, most settings)
 ##### Windows
 `C:\ProgramData\Radarr`
 
