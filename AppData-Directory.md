@@ -8,7 +8,7 @@ Radarr's AppData folder contains the databases (`nzbdrone.db` and `logs.db`), lo
 ##### Ubuntu
 `/home/$user/.config/Radarr` (`~/.config/Radarr`)
 
-#### Arch Linux
+##### Arch Linux
 `/var/lib/radarr`
 
 ##### OS X
