@@ -15,6 +15,3 @@ You shouldn't, Docker containers are meant to be static and they should never up
 Docker Images:
 * [Linux|Server.io's](https://hub.docker.com/r/linuxserver/radarr/) tracks release.
 * [hotio's](https://hub.docker.com/r/hotio/radarr/) tracks nightly.
-
-### How can I view and edit the SQLite database?
-Download and install [DB Browser for SQLite](http://sqlitebrowser.org/) and then open the `nzbdrone.db` which can be found in the [[AppData Directory]].
