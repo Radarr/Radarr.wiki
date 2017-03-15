@@ -9,4 +9,5 @@ Because UI components are cached by the browser, changes involving these compone
 
 # Tools
 * The [Clear Cache](https://chrome.google.com/webstore/detail/clear-cache/cppjkneekbjaeellbfkmgnhonkkjfpdn) extension for Chrome can be used to quickly clear your cookies, cache and local storage. Use the example image below to configure it correctly.
+
 ![Clear Cache Example Settings](http://i.imgur.com/DRWVhoC.png)
