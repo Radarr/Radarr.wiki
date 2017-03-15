@@ -2,7 +2,7 @@ Radarr supports importing various lists of movies into your collection and can o
 
 Be sure to mouseover the **?** icon on each Add List page to get help on the required information.
 
-##CouchPotatoImport
+## CouchPotatoImport
 
 Supports importing a wanted list and (optionally) the entire "Manage" movie list from a running CouchPotato instance. 
 
@@ -10,7 +10,7 @@ The API key can be found in Couchpotato under Settings > General > Show Advanced
 
 Turning off "Only Wanted" imports both the Wanted list and everything in the "Manage" list in CouchPotato.
 
-##RSSImport
+## RSSImport
 
 Radarr supports any RSS movie lists, with some presets already available.
 
@@ -21,7 +21,7 @@ For IMDB:
 
 Note: IMDB's RSS feeds don't support large lists. If you have trouble importing a large list using the RSS method, use can  [import your IMDB lists into TMDB](https://github.com/Radarr/Radarr/wiki/Importing-IMDb-lists-into-TMDb) and use the TMDB List NetImport instead.
 
-##StevenLuImport
+## StevenLuImport
 
 Supports StevenLu's [popular-movies](https://github.com/sjlu/popular-movies) list. This list aggregates heuristics data from multiple sites (IMDB, TMDB, etc). 
 
@@ -29,7 +29,7 @@ The list itself is in JSON format here: https://s3.amazonaws.com/popular-movies/
 
 Don't change that URL in Radarr unless you know what you're doing.
 
-##TMDBImport
+## TMDBImport
 
 Supports importing from **[Theaters](https://www.themoviedb.org/movie/now-playing)**, **[Popular](https://www.themoviedb.org/movie)**, **[Top](https://www.themoviedb.org/movie/top-rated)**, **[Upcoming](https://www.themoviedb.org/movie/upcoming)** or a custom **List**.
 
@@ -37,7 +37,7 @@ Create a custom list by creating an account at https://www.themoviedb.org, then 
 
 Once your list is created, the Public List ID is in the URL (https://www.themoviedb.org/list/ **12345** )
 
-##Trakt List
+## Trakt List
 
 Supports importing from the following Trakt lists:
 
