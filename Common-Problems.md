@@ -6,7 +6,7 @@
 ![Wanted Missing Cutoff Unmet](http://i.imgur.com/j4hRMBA.png)
 
 ## Weird UI Issues
-* If you experience any weird UI issues like the Movies page not listing anything or a certain view/sort not working, try viewing in a Chrome Incognito Window or Firefox Private Window. If it works fine there, clear your browser cache and cookies for your specific ip/domain.
+* If you experience any weird UI issues like the Movies page not listing anything or a certain view/sort not working, try viewing in a Chrome Incognito Window or Firefox Private Window. If it works fine there, clear your browser cache and cookies for your specific ip/domain. For more information, see the [[Clear Cache Cookies and Local Storage]] wiki article.
 
 ## Wanted -> Cutoff Unmet Doesn't Load
 * You probably used bulk import without setting a quality profile, either because you missed it or you did a bulk import before that option was available. Use Movies -> Movie Editor to quickly add a quality profile to every movie. You might see something like the below in your log file.
