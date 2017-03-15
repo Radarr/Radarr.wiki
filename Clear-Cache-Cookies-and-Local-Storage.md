@@ -7,7 +7,7 @@
 * Safari: [Manage cookies and website data using Safari](https://support.apple.com/kb/ph21411)
 
 # Prove
-* This issue is actually super easy to prove as the cause, just open Radarr in a Chrome Incognito Window or a Firefox Private Window. If it works, this is your problem.
+* Proving this issue is the cause is very easy, just open Radarr in a Chrome Incognito Window or a Firefox Private Window. If it works there, this is your problem.
 
 # Tools
 * The [Clear Cache](https://chrome.google.com/webstore/detail/clear-cache/cppjkneekbjaeellbfkmgnhonkkjfpdn) extension for Chrome can be used to quickly clear your cookies, cache and local storage. Use the example image below to configure it correctly.
