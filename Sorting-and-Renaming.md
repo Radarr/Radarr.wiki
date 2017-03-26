@@ -38,7 +38,7 @@ Once a file has passed all those checks it is imported,  if there is an existing
 * {MediaInfo VideoCodec}
 * {Movie CleanTitle}
 * {Movie Title}
-* {Movie Title The}
+* {Movie TitleThe}
 * {Original Filename}
 * {Original Title}
 * {Quality Full}
