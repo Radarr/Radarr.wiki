@@ -12,7 +12,7 @@
 - Create a category for TV shows
 - Configure Sonarr to use the TV category; ensuring the path back to your DroneFactory folder is accurate and reachable (if across a network)
 
-## Sonarr
+## Radarr
 - The TV category for your download client (if applicable)
 - The Drone Factory folder to be the same as your download client's *Completed Download Folder*/*Completed TV Download Folder* (if you're using a category with SABnzbd this needs to be the *Completed TV Download Folder* see SABnzbd's category config page for the path)
 
