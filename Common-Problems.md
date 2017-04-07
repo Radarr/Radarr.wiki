@@ -110,7 +110,7 @@ The content of our cleanup script is
 #!/bin/bash
 
 if [ -d "$radarr_moviefile_sourcefolder" ] && [ "$(basename $radarr_moviefile_sourcefolder)" = "deluge_extracted" ] ; then
-    rm -rf $radarr_moviefile_sourcefolder
+    /bin/rm -rf $radarr_moviefile_sourcefolder
 fi
 ```
 Make sure you set execution rights on the script (chmod +x /config/cleanup).
