@@ -116,6 +116,7 @@ fi
 Make sure you set execution rights on the script (chmod +x /config/cleanup).
 
 In Radarr head over to Settings->Connect and add a new Connection->Custom Script. Add it like so:
+
 ![Custom script in Radarr](http://i.imgur.com/b7a0Est.png)
 
 Voila! You're now all set to automatically handle compressed releases. 
