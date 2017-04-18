@@ -48,7 +48,7 @@
 
 ## System -> Logs loads forever
 
-Your ad blocker is probably causing this, see [this comment on this reddit thread] (https://www.reddit.com/r/sonarr/comments/662j56/trouble_displaying_sonarr_logs_on_chrome/dgf7591/) for details.
+Your ad blocker is probably causing this, see [this comment on this reddit thread](https://www.reddit.com/r/sonarr/comments/662j56/trouble_displaying_sonarr_logs_on_chrome/dgf7591/) for details.
 
 ## Finding Cookies
 Some sites cannot be logged into automatically and require you to login manually then give the cookies to Radarr to work.  This page describes how you do that.
