@@ -12,6 +12,8 @@ Settings -> Media Management (Advanced Settings Shown) -> Movie Naming
 * File: `{Movie CleanTitle} {(Release Year)} {Edition Tags} {[Quality Title]}`
 * Folder: `{Movie CleanTitle} {(Release Year)}`
 
+Note: You can replace the spaces above with `.` or `_` if you prefer that naming format.
+
 # Windows
 
 ## Files 2 Folder
