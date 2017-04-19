@@ -9,7 +9,7 @@ There is great help available, including their [format expressions](http://www.f
 To keep this pattern for future movies, you should set:
 
 Settings -> Media Management (Advanced Settings Shown) -> Movie Naming
-* File: `{Movie CleanTitle} {(Edition Tags)} {(Release Year)} {[Quality Title]}`
+* File: `{Movie CleanTitle} {(Release Year)} {Edition Tags} {[Quality Title]}`
 * Folder: `{Movie CleanTitle} {(Release Year)}`
 
 # Windows
