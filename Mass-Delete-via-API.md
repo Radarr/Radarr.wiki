@@ -24,18 +24,16 @@ api.txt
 
 So, id's 4, 68 and 93 are the id's required for the next step.
 
---
+---
 
-Oneshot example:
-
+**Oneshot example**  
 `for i in 4 68 93; do curl https://example.com/radarr/api/movie/$i -X DELETE -H 'X-Api-Key: xxxxxxxxx' -k; done`
 
 Usage:
 * example.com - your url/hostname where radarr is served from
 * X-Api-Key - Your API key found from `https://example.com/radarr/settings/general`
 
-You can manually enter id's as $(seq x y):
-
+**Sequential Delete**  
 `for i in $(seq x y); do curl https://example.com/radarr/api/movie/$i -X DELETE -H 'X-Api-Key: xxxxxxxxx' -k; done`
 
 Usage:
