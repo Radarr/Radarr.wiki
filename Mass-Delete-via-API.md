@@ -44,3 +44,12 @@ This will remove all movies with id's from the start to the end of the series. Y
 
 **Expected response**  
 For either method shown above, a successful delete will print ``{}``.
+
+---
+
+**Automatically delete all unmonitored movies**
+
+In order to automate deletion of all unmonitored movies, use the following script at your own risk:
+
+https://gist.github.com/pstadler/bc0afefe35f608e9552e764b31f45f19 (requires [jq](https://stedolan.github.io/jq/))
+
