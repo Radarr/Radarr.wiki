@@ -10,14 +10,14 @@
 ## SABnzbd
 - Disable TV sorting (Config -> Sorting -> Series Sorting)
 - Create a category for TV shows
-- Configure Sonarr to use the TV category; ensuring the path back to your DroneFactory folder is accurate and reachable (if across a network)
+- Configure Radarr to use the TV category; ensuring the path back to your DroneFactory folder is accurate and reachable (if across a network)
 
 ## Radarr
 - The TV category for your download client (if applicable)
 - The Drone Factory folder to be the same as your download client's *Completed Download Folder*/*Completed TV Download Folder* (if you're using a category with SABnzbd this needs to be the *Completed TV Download Folder* see SABnzbd's category config page for the path)
 
 ## The Import Process ##
-Sonarr does a number of checks to verify that the download is acceptable for importing, including:
+Radarr does a number of checks to verify that the download is acceptable for importing, including:
 - Sample file check (run time is longer than 90 seconds)
 - Upgrade for existing episode file (if any)
 - Not being unpack by the download client (_UNPACK_ in SABnzbd)
