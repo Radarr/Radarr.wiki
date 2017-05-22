@@ -23,7 +23,7 @@ Radarr does a number of checks to verify that the download is acceptable for imp
 - Not being unpack by the download client (_UNPACK_ in SABnzbd)
 - Enough free space exists at the destination
 
-Once a file has passed all those checks it is imported,  if there is an existing file it is deleted, otherwise the episode file is moved and renamed (according to your naming rules). Once the file has been moved it removes the source folder as long as it is less than 70MB in size). **If no files are imported nothing is deleted**.
+Once a file has passed all those checks it is imported,  if there is an existing file it is deleted, otherwise the movie file is moved and renamed (according to your naming rules). Once the file has been moved it removes the source folder as long as it is less than 70MB in size). **If no files are imported nothing is deleted**.
 
 ## Rename Options ##
 * {Edition Tags}
