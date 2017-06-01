@@ -5,7 +5,7 @@
 [Ombi](https://github.com/tidusjar/Ombi/) gives users the ability to request movies, tv shows (series, seasons or single episodes) and music albums.
 
 ## Pulsarr
-A browser extension (currently [Chrome](https://chrome.google.com/webstore/detail/pulsarr/dcildkalkckjjdfpgagmnbbfooogopkd) and [Firefox](https://addons.mozilla.org/firefox/addon/ffpulsarr/) for adding movies to Radarr while browsing IMDB. The project is at [github/roboticsound/Pulsarr](https://github.com/roboticsound/Pulsarr).
+A browser extension (currently [Chrome](https://chrome.google.com/webstore/detail/pulsarr/dcildkalkckjjdfpgagmnbbfooogopkd) and [Firefox](https://addons.mozilla.org/firefox/addon/ffpulsarr/)) for adding movies to Radarr while browsing IMDB. The project is at [github/roboticsound/Pulsarr](https://github.com/roboticsound/Pulsarr).
 
 ## DB Browser for SQLite
  Open the `nzbdrone.db` which can be found in the [[AppData Directory]] using [DB Browser for SQLite](http://sqlitebrowser.org/).
