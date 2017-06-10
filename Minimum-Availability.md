@@ -1,3 +1,5 @@
+Do you have problems with Radarr not snatching new Blu-Ray releases? Then you probably have left the default minimum availability settings on. Read this page for more information.
+
 ## What is minimum availability?
 
 Minimum availability is a setting per movie to prevent Radarr from downloading fakes. It tells Radarr when to start considering movies as "available" and thus start snatching them from indexers, if they pop up on your RSS feeds. There are a multitude of options available to set it to (can be edited when editing a movie or in movie editor for mass changing):
