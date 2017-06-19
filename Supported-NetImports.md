@@ -54,6 +54,14 @@ Supports importing from the following Trakt lists:
 * [TopWatchedByYear](https://trakt.tv/movies/watched/yearly)
 * [TopWatchedByAllTime](https://trakt.tv/movies/watched/all)
 
-## Radarr Proxied
+## RadarrLists
 
-ASDf
+These are lists powered by the Radarr API.
+
+Generally every endpoint that produces a json list of movies from the Radarr API can be used.
+
+Currently the following endpoints are recommended / supported:
+
+* **IMDB TOP 250**: /imdb/top250
+* **IMDB Popular**: /imdb/popular
+* **IMDB Userlists**: /imdb/list?listId=ls10923847
