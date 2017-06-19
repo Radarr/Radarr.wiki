@@ -54,6 +54,6 @@ Supports importing from the following Trakt lists:
 * [TopWatchedByYear](https://trakt.tv/movies/watched/yearly)
 * [TopWatchedByAllTime](https://trakt.tv/movies/watched/all)
 
-## RadarrProxied
+## Radarr Proxied
 
 ASDf
