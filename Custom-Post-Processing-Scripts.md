@@ -105,4 +105,4 @@ if [ $PERMFILESIZE == $ORIGFILESIZE ]
 then
         rm "$LINKPATH"
         ln -s "$PERMPATH" "$LINKPATH"
-fi
+fi```
