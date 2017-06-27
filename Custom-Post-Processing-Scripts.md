@@ -92,8 +92,6 @@ sleep 20
 #Analyze deeply the item ID
 & "$plexscanner" --analyze-deeply --item $itemid
 write-output """$plexscanner"" --analyze-deeply --item $itemid" | add-content $logfile
-
-#write-output $movie_path $likemoviepath $itemid.metadata_item_id | add-content $logfile
 ```
 #### Reverse Symlinking ####
 When using private trackers, it is imperitive to continue seeding. By using this script `on Download` and `on Upgrade` moves the media to your root movie folder as set in Radarr, and will create a symlink in the original download location so you can continue to seed.
