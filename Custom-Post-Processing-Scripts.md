@@ -104,24 +104,25 @@ Symlinking is preferable over hardlinking in most cases as the root movie folder
 
 PERMPATH="$radarr_moviefile_path"
 LINKPATH="$radarr_moviefile_sourcepath"
-if [ -f "$LINKPATH" ];
-then
-        sleep 1
+
+if [[ -f "$LINKPATH" ]]; then
+    sleep 1
 else
-        exit 1
+    exit 1
 fi
+
 ORIGFILESIZE=$(stat -c%s "$LINKPATH")
 PERMFILESIZE=$(stat -c%s "$PERMPATH")
 
 sleep 30
-while [ $PERMFILESIZE != $ORIGFILESIZE ]
-do
-        sleep 60
-        PERMFILESIZE=$(stat -c%s "$PERMPATH")
+
+while [[ $PERMFILESIZE != $ORIGFILESIZE ]]; do
+    sleep 60
+    PERMFILESIZE=$(stat -c%s "$PERMPATH")
 done
-if [ $PERMFILESIZE == $ORIGFILESIZE ]
-then
-        rm "$LINKPATH"
-        ln -s "$PERMPATH" "$LINKPATH"
+
+if [[ $PERMFILESIZE == $ORIGFILESIZE ]]; then
+    rm "$LINKPATH"
+    ln -s "$PERMPATH" "$LINKPATH"
 fi
 ```
