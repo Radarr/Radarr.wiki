@@ -18,4 +18,4 @@ Docker Images:
 
 ### How can I mass delete movies from the wanted list?
 
-Sorry, you can't.
+Currently not with the UI (#soontm), but you could use a script and the API.
