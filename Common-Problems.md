@@ -171,3 +171,9 @@ This is a known issue for when the root path is either not setup during the crea
 Note that this problem can still occur even if the list is **edited** and the correct root path is set.
 
 **Workaround:** Simply create a new list, where you make sure the correct root path is set before saving the list. You can now delete your old list, as the new one will work like it is supposed to.
+
+On the latest develop version, this does not occur anymore, when using Safari or Edge as your browser.
+
+It is fixed for all browsers on the nightly version.
+
+Use the Movie Editor to fix paths of existing movies.
