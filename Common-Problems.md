@@ -163,9 +163,9 @@ In Radarr head over to Settings->Connect and add a new Connection->Custom Script
 
 Voila! You're now all set to automatically handle compressed releases. 
 
-## Root path for movies imported from lists becomes "C:\Windows\System32"
+## Root path for movies imported from lists becomes "C:\Windows\System32" or other weird paths
 
-Sometimes you can get a problem that movies that are imported from your lists, gets imported with the root path set to "C:\Windows\System32".
+Sometimes you can get a problem that movies that are imported from your lists, gets imported with the root path set to "C:\Windows\System32" or other weird paths.
 
 This is a known issue for when the root path is either not setup during the creation of the list, or if the root path has been deleted after the list was created.
 Note that this problem can still occur even if the list is **edited** and the correct root path is set.
