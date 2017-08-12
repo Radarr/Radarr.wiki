@@ -29,7 +29,7 @@ This means your sqlite database that stores most of the information for Radarr i
 Most likely this is due to a MacOS bug which caused one of the Sonarr databases to be corrupted. Follow these steps to resolve:
 
 1. In the Finder, select the Go menu, and the option **Go to Folder...**
-2. Enter _~/.config/NzbDrone_ and click the **Go** button to open Sonarr's data folder
+2. Enter _~/.config/NzbDrone_ and click the **Go** button to open Radarr's data folder
 3. Move the following files to Trash: **logs.db, logs.db-journal**
 4. Attempt to launch Radarr and see if it works. If so, congrats!
 5. If not, then the log DB didn't get corrupted, and it might have been the primary database. You will need to restore from backup.
