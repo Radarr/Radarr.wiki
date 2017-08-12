@@ -35,4 +35,4 @@ Most likely this is due to a MacOS bug which caused one of the Sonarr databases 
 5. If not, then the log DB didn't get corrupted, and it might have been the primary database. You will need to restore from backup.
 6. Move the following files to Trash: **nzbdrone.db, nzbdrone.db-journal**
 6. Open the Backups folder you see and find the .zip archive with the most recent date. Decompress it. Move everything from the resulting folder into the main Sonarr data folder, over-writing any files.
-7. Attempt to launch Radarr and see if it works. If it does not work, you'll need further support in the forums or IRC channel.
+7. Attempt to launch Radarr and see if it works. If it does not work, you'll need further support, using the [issue tracker](https://github.com/Radarr/Radarr/issues)
