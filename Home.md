@@ -14,4 +14,4 @@ The Radarr wiki should help guide you through installation and setup as well as 
 - [[API]]
 - [[Mass Delete via API]]
 - [Custom Post-Processing Scripts](https://github.com/Radarr/Radarr/wiki/Custom-Post-Processing-Scripts)
-- [[Useful-Tools]]
+- [[Useful Tools]]
