@@ -219,6 +219,9 @@ exit 0
 **Create radarr user**
 
     useradd radarr
+    or 
+    useradd --system radarr (if following the security note in the next section)
+     
 
 **Start Radarr**
 
