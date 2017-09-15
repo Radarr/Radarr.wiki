@@ -9,7 +9,9 @@ This will create api.txt and enter the json response, where you can browse at yo
 `cat api.txt| jq '.[] | .id' > todelete.txt`
 
 JQ Allows for filtering items based on their attributes:
+
 `cat api.txt| jq '.[] | select(.monitored | not) | .id' > todelete.txt`
+
 would add all movies there `monitored` is not TRUE.
 
 The first indented column is the main id that radarr uses, the other indented id's are irrelevent:
