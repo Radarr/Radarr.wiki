@@ -45,7 +45,7 @@ If you'd like to give a little more weight to a release without *requiring* it, 
 
 **Delay Profiles**
 
-You can also set up Delay Profiles to wait to download preferred releases until after a certain time has elapses, this will allow extra time for releases with your preferred tags or cutoffs to be released. 
+You can also set up Delay Profiles to wait to download preferred releases until after a certain time has elapsed, this will allow extra time for releases with your preferred tags or cutoffs to be released. 
 
 For example, this delay profile will wait one day to start the download, and if any releases containing your preferred tags come across it will be preferred over others that do not have the preferred tags.
 
