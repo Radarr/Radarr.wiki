@@ -4,7 +4,7 @@ Radarr uses "Scene" quality tags to match qualities that you can apply to Qualit
 
 ### WORKPRINT
 
-A workprint of a film generally contains timecode and usually has watermarks fromt he studio involved in the production of the film. Thes "proxy" copies of a film often go between the editorial and visual effects departments of the film crew. A workprint may be of any resolution, but are generally lower quality versions of the film used to show progress on the editorial or post-production process. Therefore, these may not be at all the same as a theatrical version of the film, and may be missing many of the visual effects that end up making it to the theatrical release.
+A workprint of a film generally contains timecode and usually has watermarks from the studio involved in the production of the film. These "proxy" copies of a film often go between the editorial and visual effects departments of the film crew. A workprint may be of any resolution, but are generally lower quality versions of the film used to show progress on the editorial or post-production process. Therefore, these may not be at all the same as a theatrical version of the film, and may be missing many of the visual effects that end up making it to the theatrical release.
 
 ### CAM
 
