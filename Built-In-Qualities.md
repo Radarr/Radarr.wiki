@@ -1,5 +1,3 @@
-# Qualities
-
 Radarr uses "Scene" quality tags to match qualities that you can apply to Quality Profiles. This page will explain these profiles so you can make better informed decisions on what each one means.
 
 ### WORKPRINT
