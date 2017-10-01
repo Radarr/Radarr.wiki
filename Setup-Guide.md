@@ -9,7 +9,7 @@
 ## Profiles
 **Qualities**
 
-Each [Quality](https://github.com/Radarr/Radarr/wiki/Built-In-Qualities) shown in the Profiles section can be selected or deselected for each quality profile. This allows you to create specific quality hierarchies, and you can choose a specific profile to use on a per-movie basis. Qualities shown higher on the list are "preferred" over lower qualities. 
+Each [Quality](https://github.com/Radarr/Radarr/wiki/Built-In-Qualities) shown in the Profiles section can be selected or deselected for each quality profile. This allows you to create specific quality hierarchies, and you can choose a specific profile to use on a per-movie basis.
 
 You can re-order this list, so you can place specific qualities in any order you wish to use—with higher priority qualities at the top, and lower priority qualities at the bottom. If you want to create an "archive" quality profile for older movies you have already seen, you can place what would normally be construed as "lower quality" versions above "higher quality" versions to automatically download smaller files on titles which that "Archive" quality profile is applied to.
 
