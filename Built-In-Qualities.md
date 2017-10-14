@@ -8,7 +8,7 @@ A workprint of a film generally contains timecode and usually has watermarks fro
 
 A cam is a theater rip usually done with a digital video camera. A mini tripod is sometimes used, but a lot of the time this won't be feasible, so the camera may shake. Seating placement isn't always ideal, and it might be filmed from an awkward angle.
 
-If cropped properly, this is hard to tell unless there's text on the screen, but a lot of times these are left with triangular borders on the top and bottom of the screen. Sound is taken from the onboard microphone of the camera, and especially in comedies, laughter can often be heard during the film. Due to these factors picture and sound quality are usually quite poor, but sometimes we're lucky, and the theater will be' fairly empty and a fairly clear signal will be heard.
+If cropped properly, this is hard to tell unless there's text on the screen, but a lot of times these are left with triangular borders on the top and bottom of the screen. Sound is taken from the onboard microphone of the camera, and especially in comedies, laughter can often be heard during the film. Due to these factors picture and sound quality are usually quite poor, but sometimes we're lucky, and the theater will be fairly empty and a fairly clear signal will be heard.
 
 ### TELESYNC (TS)
 
@@ -40,7 +40,7 @@ A rip of a film from a streaming service, usually resized from its original size
 
 ### Bluray-480p
 
-A re-encode of the final released Blu-ray, downscaled to 480p resolution (720x480 @ 16:9, any other AR may be a different resolution). If possible this is released PRE retail. It should be excellent quality for the resolution. Bitrates may vary, but these are generally encoded to DivX, XviD, or AVC and offer the tradeoff of a small perceived quality reduction over the original source while drastically reducing filesize. These are generally MKV or MP4, but some DivX/XviD are around as well which use AVI.
+A re-encode of the final released Blu-ray, downscaled to 480p resolution (720x480 @ 16:9, any other Aspect Ratio may be a different resolution). If possible this is released PRE retail. It should be excellent quality for the resolution. Bitrates may vary, but these are generally encoded to DivX, XviD, or AVC and offer the tradeoff of a small perceived quality reduction over the original source while drastically reducing filesize. These are generally MKV or MP4, but some DivX/XviD are around as well which use AVI.
 
 ### Bluray-576p
 
@@ -56,7 +56,7 @@ A rip of a film from a streaming service, released in 720p resolution (1280x720 
 
 ### Bluray-720p
 
-A re-encode of the final released Blu-ray, downscaled to 720p resolution (1280x720 @ 16:9, any other AR may be a different resolution). If possible this is released PRE retail. It should be excellent quality for the resolution. Bitrates may vary, but these are generally encoded to AVC or HEVC and offer the tradeoff of a small perceived quality reduction over the original source while drastically reducing filesize. These are generally MKV or MP4 container.
+A re-encode of the final released Blu-ray, downscaled to 720p resolution (1280x720 @ 16:9, any other aspect ratio may be a different resolution). If possible this is released PRE retail. It should be excellent quality for the resolution. Bitrates may vary, but these are generally encoded to AVC or HEVC and offer the tradeoff of a small perceived quality reduction over the original source while drastically reducing filesize. These are generally MKV or MP4 container.
 
 ### HDTV-1080p
 
@@ -64,11 +64,11 @@ A re-encode of the final released Blu-ray, but broadcast over HD cable or satell
 
 ### WEBDL-1080p
 
-A rip of a film from a streaming service, released in 1080p resolution (1920x1080 @ 16:9, any other AR may be a different resolution). These are nearly as good as a Blu-ray source but can suffer from audio lag or visual artifacts from the adaptive bitrate of streaming services. If a ripper's internet connection drops to a point where the bitrate lowers, the source bitrate could change dynamically, causing variations in picture quality. Most releases that suffer from an extreme amount of visual artifacts are NUKED and a PROPER is generally released to fix any wild variations in adaptive bitrate.
+A rip of a film from a streaming service, released in 1080p resolution (1920x1080 @ 16:9, any other aspect ratio may be a different resolution). These are nearly as good as a Blu-ray source but can suffer from audio lag or visual artifacts from the adaptive bitrate of streaming services. If a ripper's internet connection drops to a point where the bitrate lowers, the source bitrate could change dynamically, causing variations in picture quality. Most releases that suffer from an extreme amount of visual artifacts are NUKED and a PROPER is generally released to fix any wild variations in adaptive bitrate.
 
 ### Bluray-1080p
 
-A re-encode of the final released Blu-ray, at its native 1080p resolution (1920x1080 @ 16:9, any other AR may be a different resolution). If possible this is released PRE retail. It should be excellent quality and the same resolution as the source. Bitrates may vary, but these are generally encoded to AVC or HEVC and offer the tradeoff of a small perceived quality reduction over the original source while slightly reducing filesize. These are generally MKV or MP4 container.
+A re-encode of the final released Blu-ray, at its native 1080p resolution (1920x1080 @ 16:9, any other aspect ratio may be a different resolution). If possible this is released PRE retail. It should be excellent quality and the same resolution as the source. Bitrates may vary, but these are generally encoded to AVC or HEVC and offer the tradeoff of a small perceived quality reduction over the original source while slightly reducing filesize. These are generally MKV or MP4 container.
 
 ### Remux-1080p
 
@@ -76,11 +76,11 @@ The final released Blu-ray, remuxed into a container MKV. The original audio tra
 
 ### HDTV, WEBDL, Blu-ray, and Remux-2160p
 
-4K versions of films that are released in generally HEVC codec and could be either 8-bit or 10-bit color reproduction or from an HDR source. These are released in 3840x2160 at 16:9, any other aspect ratio may be different. The source may vary, since 4K content comes from a variety of sources, read up on the sources above to get a better understanding of where the source comes from.
+4K versions of films that are released in generally HEVC codec and could be either 8-bit or 10-bit color reproduction or from an HDR source. These are released in 3840x2160 at 16:9, any other aspect ratio may be a different resolution. The source may vary, since 4K content comes from a variety of sources, read up on the sources above to get a better understanding of where the source comes from.
 
 ### BR-DISK
 
-The original Blu-ray disc, with it's AVC folder structure and no change in container format. Some media players are unable to deal with these, but they are generally used for archival purposes. The original Blu-ray disc content is unmodified.
+The original Blu-ray disc, with it's AVC folder structure and no change in container format. Some media players are unable to deal with these, but they are generally used for archival purposes. The original Blu-ray disc content is unmodified. Most of the time, these have been run through an HDCP decryption process already via the ripper. Sometimes they are still encrypted.
 
 ### Raw-HD
 
