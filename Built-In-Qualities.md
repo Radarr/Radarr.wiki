@@ -1,4 +1,4 @@
-Radarr uses "Scene" quality tags to match qualities that you can apply to Quality Profiles. This page will explain these qualities so you can make better informed decisions on what each one means.
+Radarr uses "Scene" quality tags to match qualities that you can apply to [Quality Profiles](https://github.com/Radarr/Radarr/wiki/Setup-Guide#qualities). This page will explain these qualities so you can make better informed decisions on what each one means.
 
 ### WORKPRINT
 
