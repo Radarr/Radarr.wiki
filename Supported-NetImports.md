@@ -64,4 +64,4 @@ Currently the following endpoints are recommended / supported:
 
 * **IMDB TOP 250**: /imdb/top250
 * **IMDB Popular**: /imdb/popular[?limit=10] (The optional limit parameter allows you to control how many popular movies are returned.)
-* **IMDB Userlists**: /imdb/list?listId=ls10923847
+* **IMDB Userlists**: /imdb/list?listId=ls10923847 or /imdb/list?listId=ur1236576 for watchlists.
