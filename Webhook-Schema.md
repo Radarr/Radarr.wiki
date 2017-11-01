@@ -48,17 +48,13 @@ This page provides a [JSON schema](http://json-schema.org/) for validating event
             }
         },
         "remoteMovie": {
-            "type": ["array", "null"],
-            "minItems": 1,
-            "items": {
-                "type": "object",
-                "required": ["title", "year"],
-                "properties": {
-                    "title": { "type": "string" },
-                    "year": { "type": "integer", "minimum": 1800 },
-                    "tmdbId": { "type": "integer" }.
-                    "imdbId": {"type": "string" }
-                }
+            "type": "object",
+            "required": ["title", "year"],
+            "properties": {
+                "title": { "type": "string" },
+                "year": { "type": "integer", "minimum": 1800 },
+                "tmdbId": { "type": "integer" }.
+                "imdbId": {"type": "string" }
             }
         },
         "release": {
