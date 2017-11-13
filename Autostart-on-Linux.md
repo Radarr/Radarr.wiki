@@ -102,7 +102,7 @@ You'll need to have already created an radarr user.
 APP_PATH=/opt/Radarr
 
 # user
-RUN_AS=root
+RUN_AS=radarr
 
 # path to mono bin
 DAEMON=$(which mono)
