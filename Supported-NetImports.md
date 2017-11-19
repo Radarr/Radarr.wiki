@@ -14,6 +14,8 @@ Turning off "Only Wanted" imports both the Wanted list and everything in the "Ma
 
 Radarr supports any RSS movie lists, with some presets already available.
 
+**This method of adding IMDB lists is deprecated, please use [Radarr Lists](https://github.com/Radarr/Radarr/wiki/Supported-NetImports#radarrlists)**
+
 For IMDB: 
 
 * List ID is in the list's URL (http://rss.imdb.com/list/ **ls002448041** /) [Include the letters "ls"]
