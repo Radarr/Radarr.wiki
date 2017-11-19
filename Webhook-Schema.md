@@ -53,7 +53,7 @@ This page provides a [JSON schema](http://json-schema.org/) for validating event
             "properties": {
                 "title": { "type": "string" },
                 "year": { "type": "integer", "minimum": 1800 },
-                "tmdbId": { "type": "integer" }.
+                "tmdbId": { "type": "integer" },
                 "imdbId": {"type": "string" }
             }
         },
