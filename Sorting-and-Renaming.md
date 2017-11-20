@@ -53,9 +53,9 @@ Once a file has passed all those checks it is imported,  if there is an existing
 A good allround naming scheme, that works for Radarr/Sonarr (on bulk import), Plex and most of the stuff build on guessit. Also added is a naming scheme for Sonarr. If other people have come up with a better solution, please add them.
 
 ```
-{Movie CleanTitle} ({Release Year}) - {[EDITION TAGS]}{[QUALITY PROPER]}{[QUALITY TITLE]}{[MEDIAINFO AUDIOCODEC}{ MEDIAINFO AUDIOCHANNELS]}{[MEDIAINFO VIDEOCODEC]}{-RELEASE GROUP}
-The Movie Title (2010) - [ULTIMATE EXTENDED EDITION][PROPER][BLURAY-1080P][DTS 5.1][X264]-EVOLVE
+{Movie CleanTitle} ({Release Year}) - {[EDITION TAGS]}{[QUALITY FULL]}{[MEDIAINFO AUDIOCODEC}{ MEDIAINFO AUDIOCHANNELS]}{[MEDIAINFO VIDEOCODEC]}{-RELEASE GROUP}
+The Movie Title (2010) - [ULTIMATE EXTENDED EDITION][BLURAY-1080P PROPER][DTS 5.1][X264]-EVOLVE
 
-{Series CleanTitle} - S{season:00}E{episode:00} - {[QUALITY PROPER]}{[QUALITY TITLE]}{[MEDIAINFO AUDIOCODEC}{ MEDIAINFO AUDIOCHANNELS]}{[MEDIAINFO VIDEOCODEC]}{-RELEASE GROUP}
-The Series Title 2010 - S01E01 - [PROPER][HDTV-720P][DTS 5.1][X264]-RLSGRP
+{Series CleanTitle} - S{season:00}E{episode:00} - {[QUALITY FULL]}{[MEDIAINFO AUDIOCODEC}{ MEDIAINFO AUDIOCHANNELS]}{[MEDIAINFO VIDEOCODEC]}{-RELEASE GROUP}
+The Series Title 2010 - S01E01 - [HDTV-720P PROPER][DTS 5.1][X264]-RLSGRP
 ```
