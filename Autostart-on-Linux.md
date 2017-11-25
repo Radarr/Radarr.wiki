@@ -18,7 +18,7 @@ Type=simple
 ExecStart=/usr/bin/mono --debug /opt/Radarr/Radarr.exe --nobrowser
 TimeoutStopSec=20
 KillMode=process
-Restart=always
+Restart=on-failure
 
 [Install]
 WantedBy=multi-user.target
