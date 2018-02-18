@@ -155,6 +155,8 @@ if [ -d "$radarr_moviefile_sourcefolder" ] && [ "$(basename $radarr_moviefile_so
     /bin/rm -rf $radarr_moviefile_sourcefolder
 fi
 ```
+If you used the second rar-only example script, ensure you rename the second conditional if statement from "deluge_extracted" to "EXTRACTED".
+
 Make sure you set execution rights on the script (chmod +x /config/cleanup).
 
 In Radarr head over to Settings->Connect and add a new Connection->Custom Script. Add it like so:
