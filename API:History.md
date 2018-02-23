@@ -9,15 +9,14 @@ Gets history (grabs/failures/completed)
 
 Required:
 
-`none`
+`page (int)` - 1-indexed
+
 
 Optional:
 
+`pageSize (int)` - Default: 0
+
 `sortKey (string)` - `movie.title` or `date`
-
-`page (int)` - 1-indexed Default: 1
-
-`pageSize (int)` - Default: 15
 
 `sortDir (string)` - `asc` or `desc` - Default: asc
 
