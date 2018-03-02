@@ -163,3 +163,19 @@ Instructs Radarr to search all cutoff unmet movies (Take care, since it could go
 
 ### NetImportSync ###
 Instructs Radarr to search all lists for movies not yet added to Radarr.
+
+---
+
+### missingMoviesSearch
+Instructs Radarr to search all missing movies. This functionality is similar to what CouchPotato does and runs a backlog search for all your missing movies. For example You can use this api with curl and crontab to instruct Radarr to run a backlog search on 1 AM everyday.
+
+##### Parameters
+
+`filterKey (string)` Key by which to further filter missing movies. (Possible values: monitored (recommended), all, status)
+
+`filterValue (string)` Value by which to further filter missing movies. This must correspond to the filterKey. (Possible values with respect to the ones for the filterKey above: (true (recommended), false), (all), (available, released, inCinemas, announced) 
+
+**Example:**
+`{name: "missingMoviesSearch", filterKey: "status", filterValue: "released"}`
+
+---
