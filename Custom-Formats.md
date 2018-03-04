@@ -34,7 +34,7 @@ The Value is used for the matching.
 ## Examples
 
 | Example of Tag | Example Release Name | Matching | Does it Match? |
-|---|---|---|---|---|
+|---|---|---|---|
 | S_BLURAY | Prometheus.2012.Bluray.1080p | S_BLURAY == S_BLURAY | YES |
 | S_WEBDL | Prometheus.2012.Bluray.1080p | S_BLURAY == S_WEBDL | NO |
 | S_N_WEBDL | Prometheus.2012.Bluray.1080p | S_BLURAY != S_WEBDL | YES |
