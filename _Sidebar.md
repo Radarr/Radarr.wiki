@@ -20,6 +20,7 @@
 * [[AppData Directory]]
 * [[Custom Post Processing Scripts]]
 * [[Built In Qualities]]
+* [[Custom Formats]]
 * [[Supported NetImports]]
 * [[Supported Notifications]]
 * [[Reverse Proxy]]
