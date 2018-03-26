@@ -1,3 +1,10 @@
+# Table of Contents
+
+### [1. Custom Formats](#custom-formats)
+### [2. Quality Tags](#quality-tags)
+### [3. Matching](#matching)
+### [4. Examples](#examples)
+
 # Custom Formats
 
 Custom formats are a way for you to create your own "Qualities". They work very similar to existing qualities:
@@ -42,7 +49,7 @@ The Value is used for the matching.
 | Required | RE | Makes the Quality Tag strongly required. More on that later. |
 
 
-## Examples
+## Quality Tags Examples
 
 | Example of Tag | Example Release Name | Matching | Does it Match? |
 |---|---|---|---|
