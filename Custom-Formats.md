@@ -3,7 +3,7 @@
 ### [1. Custom Formats](#custom-formats)
 ### [2. Format Tags](#format-tags)
 ### [3. Matching](#matching)
-### [4. Examples](#examples)
+### [4. Templates](#templates)
 
 # Custom Formats
 
