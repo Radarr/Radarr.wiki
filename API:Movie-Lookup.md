@@ -14,13 +14,13 @@ Required:
 Endpoint: "/movie/lookup/tmdb"
 
 Required:
-`tmdbId` =  `tmdbId=348350`
+`tmdbId` =  `348350`
 
 ##### Search using IMDB id ######
 Endpoint: "/movie/lookup/imdb"
 
 Required:
-`imdbId` =  `tmdbId=tt3778644`
+`imdbId` =  `tt3778644`
 
 #### Full Breakdown: ####
 
