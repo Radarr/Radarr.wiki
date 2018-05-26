@@ -22,7 +22,7 @@ Indexer Flags can be used as Format Tags in a Custom Format. Check out the [Cust
 | PTP_Golden | 🌟 | On PassThePopcorn, some torrents are given the Golden tag, when they meet certain encoding standards. These are usually the best encodes, with almost no perceptible quality loss. You can learn more on their wiki page. |
 | PTP_Approved | ✔ | On PassThePopcorn, some torrents are approved, when they meet the minimum standards for encoding (e.g. no low bitrates). See their wiki for more information. |
 | HDB_Internal | 🚪 | Releases on HDBits receive this tag, when the release was uploaded by one of the release groups of HDBits themselves. |
-| AHD_Internal | 🚪 | Release on Awesome HD receive this tag, when the release was uploaded by one of the release groups of Awesome HD themselves.  |
+| AHD_Internal | 🚪 | Releases on Awesome HD receive this tag, when the release was uploaded by one of the release groups of Awesome HD themselves.  |
 | G_Scene | ☠ | This flag is applied to releases that are reported to be from a scene release group by your indexer. |
 | G_Freeleech75 | ⇩⬇ | Similar to G_Freeleech, G_Freeleech75 signifies that only 25% of the size of this torrent will count towards your download quota or ratio. |
 | G_Freeleech25 | ⇩ | Similar to G_Freeleech, G_Freeleech25 signifies that only 75% of the size of this torrent will count towards your download quota or ratio. |
