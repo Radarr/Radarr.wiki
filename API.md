@@ -31,6 +31,7 @@ All requests made to the api endpoint require API Key authentication using the X
 - [Diskspace](https://github.com/Radarr/Radarr/wiki/API:Diskspace)
 - [History](https://github.com/Radarr/Radarr/wiki/API:History)
 - [Movie](https://github.com/Radarr/Radarr/wiki/API:Movie)
+- [Movie Lookup](https://github.com/Radarr/Radarr/wiki/API:Movie-Lookup)
 - [System-Status](https://github.com/Radarr/Radarr/wiki/API:System-Status)
 
 ## Examples
