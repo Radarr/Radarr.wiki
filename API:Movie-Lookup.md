@@ -4,19 +4,20 @@
 Searches for new movies on trakt
 
 ##### Search by term ######
-**Endpoint: "/movie/lookup"**
+
+Endpoint: "/movie/lookup"
 
 Required:
 `term` = Either the Movie's Name, using `%20` to signify spaces, as in `term=Star%20Wars`
 
 ##### Search by The Movie Database ID ######
-**Endpoint: "/movie/lookup/tmdb"**
+Endpoint: "/movie/lookup/tmdb"
 
 Required:
 `tmdbId` =  `tmdbId=348350`
 
 ##### Search using IMDB id ######
-**Endpoint: "/movie/lookup/imdb"**
+Endpoint: "/movie/lookup/imdb"
 
 Required:
 `imdbId` =  `tmdbId=tt3778644`
