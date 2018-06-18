@@ -27,8 +27,8 @@ Install dependencies (Fedora):
     dnf install mono-core mono-devel mono-locale-extras curl mediainfo
 
 Install dependencies (Centos):
-
-yum install mono-core mono-devel mono-locale-extras curl mediainfo -y
+   
+    yum install mono-core mono-devel mono-locale-extras curl mediainfo -y
 
 Now proceed to [Manually Install Radarr](/Radarr/Radarr/wiki/Installation#manually-install-radarr).
 
