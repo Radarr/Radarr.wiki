@@ -20,7 +20,7 @@ Now proceed to [Manually Install Radarr](/Radarr/Radarr/wiki/Installation#manual
 
 If you are on Ubuntu 16.04 or earlier, you should also update your mediainfo to the latest using [the official releases](https://mediaarea.net/en/MediaInfo/Download/Ubuntu).
 
-### Fedora ###
+### Fedora / CentOS ###
 
 Install dependencies:
 
