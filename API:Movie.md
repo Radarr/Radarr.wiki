@@ -277,3 +277,12 @@ Optional:
 ````JSON
 {}
 ````
+
+## Examples
+
+### Getting a downloaded movie info with Curl on Linux
+Example of instructing Radarr to give us the JSON formatted info of a movie available in local database.
+Note: Your movie ID is not TMDB or IMDB id. It will be generated and assigned to your movie by your radarr installation. In post processing scripts you can get it via `$radarr_movie_id` environment variable or by running the below command without `/{id}`. In this example my movie {id} is `166`
+```
+curl -X GET "http://RADARRIP:RADARRPORT/api/movie/166?apikey=RADARRAPIKEY"
+```
