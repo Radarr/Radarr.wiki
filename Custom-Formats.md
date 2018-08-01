@@ -90,3 +90,9 @@ Radarr provides a wide range of predefined templates. They are explained below a
 **Description:** This custom format matches any releases that have "sub" or "subs" in their release title.
 
 **Usage:** This format is useful, if most of your releases with hardcoded subs are matched by this. By moving this custom format to the bottom of your profile, Radarr will try to upgrade releases that match this format, to one without this. Therefore, Radarr will replace releases with hardcoded subs with ones that do not have hardcoded subs.
+
+### Multi Language
+
+**Description:** This custom format can be used as a template to make Radarr upgrade / prefer releases with multiple languages. By default it matches releases that contain either English, French or Both as languages.
+
+**Usage:** This format can be easily customized by adding or removing desired languages.
