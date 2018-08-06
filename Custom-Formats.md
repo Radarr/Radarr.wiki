@@ -97,3 +97,5 @@ Radarr provides a wide range of predefined templates. They are explained below a
 **Description:** This custom format can be used as a template to make Radarr upgrade / prefer releases with multiple languages. By default it matches releases that contain either English, French or Both as languages.
 
 **Usage:** This format can be easily customized by adding or removing desired languages.
+
+# How To Apply
