@@ -4,6 +4,7 @@
 ### [2. Format Tags](#format-tags)
 ### [3. Matching](#matching)
 ### [4. Templates](#templates)
+### [5. How To Apply]
 
 # Custom Formats
 
