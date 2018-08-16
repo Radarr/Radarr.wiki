@@ -103,6 +103,8 @@ When the magnifying glass icon is clicked, a single historical search is stared;
 
 In other words, after you add a show to Radarr, first toggle the banner to select either show, season or individual episodes, and then click the magnifying glass to start a historical search for those selections.
 
+Note also that there is no automated backlog search. Instead, go to Wanted > Missing or Cutoff Unmet, and click search  to invoke a backlog search.
+
 ## Misc
 
 * We use [The MovieDB](https://www.themoviedb.org) for gathering information. Sometimes a movie in IMDb is not TMDb, please help by contributing to TMDb and the movie will then show up in Radarr Movie Look up.
