@@ -103,7 +103,7 @@ When the magnifying glass icon is clicked, a single historical search is stared;
 
 In other words, after you add a show to Radarr, first toggle the banner to select either show, season or individual episodes, and then click the magnifying glass to start a historical search for those selections.
 
-Note also that there is no automated backlog search. Instead, go to Wanted > Missing or Cutoff Unmet, and click search  to invoke a backlog search.
+Note also that there is no automated backlog search (historical search for missing episodes). Instead, go to Wanted > Missing or Cutoff Unmet, and click search  to invoke a backlog search.
 
 ## Misc
 
