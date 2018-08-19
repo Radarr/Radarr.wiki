@@ -7,7 +7,7 @@
 # Settings #
 
 Radar searches for downloads that match the settings for:
-* quality - resolution (720p, 1080p) and format such as, DVD, WebDL, Bluray, etc., with size limits.
+* quality - a size limit for a resolution (720p, 1080p) and format (DVD, WebDL, Bluray).
 * profile - a list of preferred qualities.
 
 ## Qualities
