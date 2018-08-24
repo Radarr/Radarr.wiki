@@ -30,6 +30,8 @@ NOTE: PlexGuide Installs Docker on your Machine
 4. Radarr will install in under 15 seconds
 5. Follow screen instructions on how to access (example radarr - radarr.domain.com, ipv4:7878, domain:7878)
 
+![](https://plexguide.com/news/wp-content/uploads/2018/08/Snip20180824_87.png)
+
 ### Fedora / CentOS ###
 
 Install dependencies (Fedora):
