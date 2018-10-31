@@ -28,11 +28,16 @@ Once a file has passed all those checks it is imported,  if there is an existing
 ## Rename Options ##
 * {Edition Tags}
 * {IMDb Id}
+* {MediaInfo 3D}
 * {MediaInfo Audio}
 * {MediaInfo AudioChannels}
 * {MediaInfo AudioCodec}
+* {MediaInfo AudioLanguages}
+* {MediaInfo AudioLanguagesAll}
 * {MediaInfo Full}
+* {MediaInfo HDR}
 * {MediaInfo Simple}
+* {MediaInfo SubtitleLanguages}
 * {MediaInfo Video}
 * {MediaInfo VideoBitDepth}
 * {MediaInfo VideoCodec}
