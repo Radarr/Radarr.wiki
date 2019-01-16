@@ -21,6 +21,7 @@
 * [[Custom Post Processing Scripts]]
 * [[Built In Qualities]]
 * [[Custom Formats]]
+* [[Multiple Instances on Windows]]
 * [[Supported NetImports]]
 * [[Supported Notifications]]
 * [[Reverse Proxy]]
