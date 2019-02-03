@@ -135,10 +135,16 @@ if [[ $PERMFILESIZE == $ORIGFILESIZE ]]; then
 fi
 ```
 
-A quick way to test scripts is to create a testing environment using Movie Test (2013). 
+A quick way to test scripts is to create a testing environment using the movie "Test (2013)". 
 
 ```
-mkdir -p ~/test  && cd ~/test && touch "Test (2013).nfo" && touch "Test (2013).por.srt" && touch "Test (2013).por.forced.srt" && touch "Test (2013).eng.srt" && touch "Test (2013).mkv" && cp -R ~/test /path/to/folder/to/import.
+mkdir -p ~/test && cd ~/test && touch "Test (2013).nfo" "Test (2013).por.srt" "Test (2013).por.forced.srt" "Test (2013).eng.srt" "Test (2013).mkv" && cp -R ~/test /path/to/folder/to/import
 ```
 
-This way you can manual import this movie and trigger the script. You can just run it again to repopulate the files. 
+or in bash:
+
+```
+mkdir -p ~/test && cd ~/test && touch "Test (2013)."{nfo,por.srt,por.forced.srt,eng.srt,mkv} && cp -R ~/test /path/to/folder/to/import
+```
+
+This way you can manually import this movie and trigger the script. You can just run it again to repopulate the files. 
