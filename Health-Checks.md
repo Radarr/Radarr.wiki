@@ -13,7 +13,7 @@ Mono version 4.x and higher are also available and provides a better experience 
 Rejoice, the developers have released a new update. This generally means awesome new features and squashed piles of bugs (right?).
 Apparently you don't have Auto-Updating enabled, so you'll have to figure out how to update on your platform.
 Pressing the Install button on the System -> Updates page is probably a good starting point.
-But while you're at it, read the change log to find out what the relevant changes were.
+But while you're at it, read the <a href="https://github.com/Radarr/Radarr/blob/develop/CHANGELOG.md" target="_blank">change log ⧉</a> to find out what the relevant changes were.
 
 _(This warning will not appear if your current version is less than 14 days old)_
 
