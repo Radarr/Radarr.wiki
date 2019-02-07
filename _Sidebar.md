@@ -13,7 +13,8 @@
 * [[Clear Cache Cookies and Local Storage]]
 * [[Common Problems]]
 * [[Health Checks]]
-
+* [[Remote Path Mappings explained]]
+* [[How to make sure Radarr doesnt snatch Full BluRays]]
 ---
 
 **Additional Configuration**
