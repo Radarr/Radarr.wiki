@@ -138,7 +138,7 @@ Optional:
 
 ---
 
-### RenameMovies ###
+### RenameMovie ###
 Instruct Radarr to rename all files in the provided movies.
 
 ##### Parameters ######
