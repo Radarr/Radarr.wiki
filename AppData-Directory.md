@@ -18,5 +18,4 @@ Radarr's AppData folder contains the databases (`nzbdrone.db` and `logs.db`), lo
 `/usr/local/radarr/var/.config/Radarr`
 
 ##### QNAP
-`/share/MD0_DATA/homes/admin/.config/Radarr`
-`/share/CACHEDEV1_DATA/RADARR_CONFIG`
+`/share/MD0_DATA/.qpkg/Radarr/Home/.config/` or `/share/CACHEDEV1_DATA/.qpkg/Radarr/Home/.config` depending on how your Volume is set up
