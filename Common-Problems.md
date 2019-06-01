@@ -190,3 +190,11 @@ On the latest develop version, this does not occur anymore, when using Safari or
 It is fixed for all browsers on the nightly version.
 
 Use the Movie Editor to fix paths of existing movies.
+
+## Movie Imported, But Source File And Torrent Not Deleted
+
+* Check if you have Completed Download Handling - Remove turned on. (This does not work if you are using rtorrent.)
+
+![Settings](https://i.imgur.com/owNqa3s.png)
+
+* If you are using deluge make sure auto-managed is turned on. And that torrents get paused  when they reach specified seeding quota.
