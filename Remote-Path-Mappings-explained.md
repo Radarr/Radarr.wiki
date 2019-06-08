@@ -12,7 +12,7 @@ for this I will use screenshots used from Radarr.
 
 # Do I need Remote Path Mappings ?
 
-If your download client is on another system then Radarr/Sonarr then you probably need to make use of Remote Path Mappings.
+If your download client is on a system other than Radarr/Sonarr then you probably need to make use of Remote Path Mappings.
 
 You will get a error that looks a little bit like the following screenshot.
 
