@@ -3,7 +3,7 @@
 
 # How?
 * Chrome: [Clear cache and cookies](https://support.google.com/accounts/answer/32050)
-* Firefox: [How to clear the Firefox cache](https://support.mozilla.org/t5/Cookies-and-cache/How-to-clear-the-Firefox-cache/ta-p/2472)
+* Firefox: [How to clear the Firefox cache](https://support.mozilla.org/en-US/kb/how-clear-firefox-cache)
 * Safari: [Manage cookies and website data using Safari](https://support.apple.com/kb/ph21411)
 
 # Prove
