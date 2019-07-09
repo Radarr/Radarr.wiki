@@ -14,7 +14,6 @@ You shouldn't, Docker containers are meant to be static and they should never up
 
 Docker Images:
 * [Linux|Server.io's](https://hub.docker.com/r/linuxserver/radarr/) tracks release.
-* [hotio/suitarr](https://hub.docker.com/r/hotio/suitarr/) tracks nightly.
 
 ### How can I mass delete movies from the wanted list?
 
