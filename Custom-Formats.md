@@ -100,4 +100,7 @@ Radarr provides a wide range of predefined templates. They are explained below a
 
 **Usage:** This format can be easily customized by adding or removing desired languages.
 
-# How To Apply
+## Complex Examples
+
+### Surround Sound
+`C_RXRQ_DTS\-?(HD|X)|TRUEHD|ATMOS|DD(\+|P)(5|7)`
