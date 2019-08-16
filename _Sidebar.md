@@ -42,4 +42,5 @@
 * [History](https://github.com/Radarr/Radarr/wiki/API:History)
 * [Movie](https://github.com/Radarr/Radarr/wiki/API:Movie)
 * [Movie Lookup](https://github.com/Radarr/Radarr/wiki/API:Movie-Lookup)
+* [Queue](https://github.com/Radarr/Radarr/wiki/API:Queue)
 * [System Status](https://github.com/Radarr/Radarr/wiki/API:System-Status)
