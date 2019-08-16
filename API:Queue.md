@@ -3,7 +3,7 @@
 ## GET ##
 
 ##### Summary #####
-Gets currently downloading info
+Gets queue info (downloading/completed, ok/warning)
 
 ##### Parameters ######
 
