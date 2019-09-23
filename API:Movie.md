@@ -277,6 +277,7 @@ Required:
 
 Optional:
 `deleteFiles (bool)` - if true the movie folder and all files will be deleted when the movie is deleted
+`addExclusion (bool)` - if true the movie TMDBID will be added to the import exclusions list when the movie is deleted 
 
 ##### Returns JsonObject ######
 ````JSON
