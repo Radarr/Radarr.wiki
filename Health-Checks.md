@@ -144,13 +144,13 @@ You can prevent the warning by disabling the affected indexer.
 
 Run the Test on the indexer to force Radarr to recheck the indexer, please note that the Health Check warning will not always disappear immediately.
 
-### Series Folders ###
+### Movies Folders ###
 
 #### Missing root folder ####
 
 This message may appear if a previous root folder is no longer used. To remove old root folders:
 
-    Begin adding a new Series* by searching for a name, but do not submit
+    Begin adding a new Movie* by searching for a name, but do not submit
     In the 'Path' dropdown, select 'Add a different path'
     Click the cross at the end of a row to remove the unused path
 
