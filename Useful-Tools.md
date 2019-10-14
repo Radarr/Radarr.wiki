@@ -9,3 +9,6 @@ A browser extension (currently [Chrome](https://chrome.google.com/webstore/detai
 
 ## DB Browser for SQLite
  Open the `nzbdrone.db` which can be found in the [[AppData Directory]] using [DB Browser for SQLite](http://sqlitebrowser.org/).
+
+## Radarr & Sonarr Companion - Android App
+Add new movies/shows to your system easily with your phone. App available at : https://play.google.com/store/apps/details?id=easy.radarr
