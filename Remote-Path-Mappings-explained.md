@@ -4,17 +4,17 @@ Remote Path Mappings explained for Sonarr/Radarr
 
 # Description
 
-Seems that allot of people don't understand how the remote path mapping works for Sonarr/Radarr.
+Seems that a lot of people don't understand how the remote path mapping works for Sonarr/Radarr.
 I will try to explain it with some screenshots and a short description,
 for this I will use screenshots used from Radarr.
 
 
 
-# Do I need Remote Path Mappings ?
+# Do I need Remote Path Mappings?
 
 If your download client is on a system other than Radarr/Sonarr then you probably need to make use of Remote Path Mappings.
 
-You will get a error that looks a little bit like the following screenshot.
+You will get an error that looks a little bit like the following screenshot.
 
 ![OH NO!!!](http://my.jetscreenshot.com/13737/20190126-oiao-44kb.png)
 
@@ -22,13 +22,13 @@ So looking at this screenshot it seems we need to make use of Remote Path Mappin
 
 ------
 
-# How ?
+# How?
 
-First we navigate in Radarr to the Settings => `Download Client` Tab.
+First, we navigate in Radarr to the Settings => `Download Client` Tab.
 
 ![Download Client Tab](http://my.jetscreenshot.com/13737/20190126-5k5d-31kb.png)
 
-At the bottom you choose `Add new mapping`
+At the bottom, choose `Add new mapping`
 
 ![add new mapping](http://my.jetscreenshot.com/13737/20190126-gsm6-11kb.png)
 
@@ -44,11 +44,11 @@ A screen will popup with the following options.
 
 ------
 
-# Now some screenshots with a examples that I use for this tutorial.
+# Now some screenshots with a few examples that I use for this tutorial.
 
 - [x] QBittorrent
 - [ ] NZBGet
-- [ ] other client ?
+- [ ] other client?
 
 ## Host:
 
@@ -79,13 +79,8 @@ This is what you add in your Remote Path in Remote Path Mapping.
 
 To find what you need to put in in your local path you need to know how Radarr is able to access the files your download client downloaded.
 And this can be done in different ways.
-Mounting/Networkshare what ever but Radarr/Sonarr needs to have local access to it so you need to figure this one out your self what's the best way for Radarr/Sonarr to access the download clients downloaded files.
+Mounting/Networkshare whatever but Radarr/Sonarr needs to have local access to it so you need to figure this one out your self what's the best way for Radarr/Sonarr to access the download clients downloaded files.
 
 The final result will look something like this.
 
 ![Qbittorrent Final Result](http://my.jetscreenshot.com/13737/20190126-ngqk-13kb.png)
-
-
-
-
-
