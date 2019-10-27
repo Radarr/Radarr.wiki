@@ -11,13 +11,13 @@ and make sure the used profile is making use of it (or better said not).
 
 `Navigate to Settings => Custom Formats`
 
-![](images/image-20191027165122728.png)
+![](https://github.com/TRaSH-/Tutorials-FAQ/blob/master/Radarr/images/image-20191027165122728.png)
 
-Then click on the![](images/image-20191027165508102.png)  to add a new Custom Format.
+Then click on the![](https://github.com/TRaSH-/Tutorials-FAQ/raw/master/Radarr/images/image-20191027165508102.png)  to add a new Custom Format.
 
 On the new popup at the bottom you have the option `Advanced` and click on `Custom`
 
-![](images/image-20191027165328556.png)
+![](https://github.com/TRaSH-/Tutorials-FAQ/raw/master/Radarr/images/image-20191027165328556.png
 
 Again a new popup will appear.
 
@@ -27,7 +27,7 @@ Enter the following info
 
 `Format Tags` => `C_RXRQ_(AVC|VC-1|HEVC)` `M_N_REMUX` `S_N_WEBDL`
 
-![](images/image-20191027165733789.png)
+![](https://github.com/TRaSH-/Tutorials-FAQ/raw/master/Radarr/images/image-20191027165733789.png)
 
 **!!! NOTE: make sure the 3 tags are entered separate !!!**
 
@@ -38,7 +38,7 @@ Scroll down to the bottom where you see Custom Formats.
 
 Make sure you uncheck your newly created Custom Profile `BR-DISK`
 
-![](images/image-20191027170313598.png)
+![](https://github.com/TRaSH-/Tutorials-FAQ/raw/master/Radarr/images/image-20191027170313598.png)
 
 
 
