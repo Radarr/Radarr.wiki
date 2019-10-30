@@ -156,6 +156,6 @@ This message may appear if a previous root folder is no longer used. To remove o
 
 Note - if the folder has been removed from the operating system, you will need to recreate the folder in the operating system, and restart Radarr, or else you will not be able to select it from the dropdown box. After that you can remove the path from the operating system.
 
-The message will continue to appear until all series have their root folder updated to the new root folder. To change the root folder for other series, visit the series editor.
+The message will continue to appear until all movies have their root folder updated to the new root folder. To change the root folder for other movies, visit the movies editor.
 
 * NB: I thought Radarr was for Movies and not Series
