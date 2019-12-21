@@ -110,7 +110,7 @@ If you only enable monitoring, Radarr will only download releases that occur aft
 
 When the magnifying glass icon is clicked, a single historical search is stared; however, the historical search is filtered to include only monitored episodes. So, monitoring of the show, season or episodes must be enabled first, before historical search.
 
-In other words, after you add a show to Radarr, first toggle the banner to select either show, season or individual episodes, and then click the magnifying glass to start a historical search for those selections.
+In other words, after you add a movie to Radarr, first toggle the banner to select either show, season or individual episodes, and then click the magnifying glass to start a historical search for those selections.
 
 Note also that there is no automated backlog search (historical search for missing episodes). Instead, go to Wanted > Missing or Cutoff Unmet, and click search  to invoke a backlog search.
 
