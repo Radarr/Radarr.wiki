@@ -4,7 +4,7 @@ Do you have problems with Radarr not snatching new Blu-Ray releases? Then you pr
 
 Minimum availability is a setting per movie to prevent Radarr from downloading fakes. It tells Radarr when to start considering movies as "available" and thus start snatching them from indexers, if they pop up on your RSS feeds. There are a multitude of options available to set it to (can be edited when editing a movie or in movie editor for mass changing):
 * **Announced**: Radarr shall consider movies available as soon as they are added to Radarr. This setting is *recommended* if you have good private trackers (or really good public ones, e.g. rarbg.to) that do not have fakes.
-* **InCinemas**: Radarr shall consider movies available as soon as movies they hit cinemas. This option is not really *recommended*.
+* **InCinemas**: Radarr shall consider movies available as soon as movies they hit cinemas. This option is not recommended.
 * **Physical / Web**: Radarr shall consider movies available as soon as the Blu-ray is released. This option is *recommended* if your indexers contain fakes often.
 * **PreDB**: Originally this setting would monitor predb.me for scene releases of that movie. However, predb.me blocks Radarr now and this setting is now the exact same as **Physical / Web** and thus *not recommended*.
 
