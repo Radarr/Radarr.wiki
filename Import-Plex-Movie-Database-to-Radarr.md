@@ -17,7 +17,7 @@ In order to perform this process you'll need:
 
 For Debian this is: 
 
-`/var/lib/Library/Application Support/Plex Media Server/Plug-in Support/Databases/com.app.plexapp.plugins.library`
+`/var/lib/plexmediaserver/Library/Application Support/Plex Media Server/Plug-in Support/Databases/com.app.plexapp.plugins.library`
 
 You'll need to extract this somewhere to use with your DB IDE or open it straight from there. For DataGrip, you need to open the Databases console and add it directly to there as a SQL database.
 
