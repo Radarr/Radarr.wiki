@@ -14,7 +14,7 @@
 * [[Common Problems]]
 * [[Health Checks]]
 * [[Remote Path Mappings explained]]
-* [[How to make sure Radarr doesnt snatch Full BluRays]]
+* [[How to make sure Radarr doesn't snatch full Blu-Rays]]
 ---
 
 **Additional Configuration**
