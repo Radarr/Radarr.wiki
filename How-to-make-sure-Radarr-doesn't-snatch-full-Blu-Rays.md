@@ -36,9 +36,9 @@ Enter the following info:
 Then, go to your used profiles.
 Scroll down to the bottom where you see Custom Formats.
 
-Make sure you uncheck your newly created Custom Profile `BR-DISK`
+Make sure you **uncheck** your newly created Custom Profile `BR-DISK`
 
 ![](https://github.com/TRaSH-/Tutorials-FAQ/raw/master/Radarr/images/image-20191027170313598.png)
 
 
-Make sure you do that with all your used Quality Profiles.
+Make sure to do that with all your used Quality Profiles.
