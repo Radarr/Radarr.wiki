@@ -7,6 +7,7 @@ The Radarr wiki should help guide you through installation and setup as well as 
 - [[Autostart on Linux]]
 
 ### Help ###
+- [[Release Branches]]
 - [[Common Problems]]
 - [[FAQ]]
 
