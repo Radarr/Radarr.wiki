@@ -183,7 +183,9 @@ Sometimes you can get a problem that movies that are imported from your lists, g
 This is a known issue for when the root path is either not setup during the creation of the list, or if the root path has been deleted after the list was created.
 Note that this problem can still occur even if the list is **edited** and the correct root path is set.
 
-**Workaround:** Simply create a new list, where you make sure the correct root path is set before saving the list. You can now delete your old list, as the new one will work like it is supposed to.
+**Workaround:** Edit each existing list and change the root folder to something *else*, save and then go *back* and edit it again to the *right* folder and save again.
+
+Or create a new list, where you make sure the correct root path is set before saving the list. You can now delete your old list, as the new one will work like it is supposed to.
 
 On the latest develop version, this does not occur anymore, when using Safari or Edge as your browser.
 
