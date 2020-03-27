@@ -148,6 +148,7 @@ Required:
 - `titleSlug (string)`
 - `images (array)`
 - `tmdbId (int)`
+- `profileId (int)`
 - `year (int)` release year. **Very important needed for the correct path!**
 - `path (string)` - full path to the movie on disk **or** `rootFolderPath (string)` - full path will be created by combining the rootFolderPath with the movie title
 
