@@ -43,4 +43,5 @@
 * [Movie](https://github.com/Radarr/Radarr/wiki/API:Movie)
 * [Movie Lookup](https://github.com/Radarr/Radarr/wiki/API:Movie-Lookup)
 * [Queue](https://github.com/Radarr/Radarr/wiki/API:Queue)
+* [List Exclusions] (https://github.com/Radarr/Radarr/wiki/API:List-Exclusions)
 * [System Status](https://github.com/Radarr/Radarr/wiki/API:System-Status)
