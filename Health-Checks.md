@@ -163,3 +163,9 @@ Note - if the folder has been removed from the operating system, you will need t
 The message will continue to appear until all movies have their root folder updated to the new root folder. To change the root folder for other movies, visit the movies editor.
 
 * NB: I thought Radarr was for Movies and not Series
+
+### Movies ###
+
+#### Movie was removed from TMDb ####
+
+The specific movie is linked to a TMdbId that was deleted from TMDb. This may mean that the movie was either removed from the DB, was a duplicate, or was re-assigned a new ID for some reason. Deleted movies will not receive any info updates and should be corrected by the user to ensure continued functionality. 
