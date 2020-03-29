@@ -30,6 +30,10 @@ This means Radarr will be unable to update itself without risking data-loss.
 
 If you're on linux, you'll probably have to change the home directory for the user that is running Radarr and copy the current contents of the ```~/.config/Radarr``` directory to preserve your database.
 
+#### Branch is for a previous version ####
+
+The update branch setup in Settings/General is for a previous version of Radarr, therefore the instance will not see correct update information in the System/Updates feed and may not receive new updates when released. 
+
 ### Download Clients ###
 
 #### No download client is available ####
