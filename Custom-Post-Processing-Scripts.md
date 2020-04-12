@@ -153,7 +153,7 @@ mkdir -p ~/test && cd ~/test && touch "Test (2013)."{nfo,por.srt,por.forced.srt,
 This way you can manually import this movie and trigger the script. You can just run it again to repopulate the files. 
 
 
-### Sample bash script to echo environmental variables
+**Sample bash script to echo environmental variables**
 ```
 #!/bin/bash
 RADARRENVLOG="/pathtoalog.log"
