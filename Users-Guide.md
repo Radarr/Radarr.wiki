@@ -11,3 +11,5 @@ When you're adding a movie you know can already be downloaded, you'll  pick the 
 ![Start search for missing movie](https://i.imgur.com/rP7URXx.png)
 
 And the best part of "RSS" is that it is *actually* a search, but without any query parameters besides your indexer/tracker categories.
+
+**Note:** This guide is written for Radarr's Aphrodite branch, known as v3.
