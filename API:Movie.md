@@ -200,7 +200,7 @@ Optional:
 }
 ````
 
-## PUT ##
+## PUT/{id} ##
 
 ##### Summary #####
 Update an existing movie
