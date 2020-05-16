@@ -37,7 +37,7 @@ If you're on linux, you'll probably have to change the home directory for the us
 
 The update branch setup in Settings/General is for a previous version of Radarr, therefore the instance will not see correct update information in the System/Updates feed and may not receive new updates when released. 
 
-### Could not connect to signalR
+#### Could not connect to signalR
 
 signalR drives the dynamic UI updates, so if your browser cannot connect to signalR on your server you won't see any real time updates in the UI.
 
