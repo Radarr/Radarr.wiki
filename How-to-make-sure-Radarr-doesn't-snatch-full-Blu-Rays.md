@@ -64,7 +64,7 @@ Enter the following info:
 Then, go to your used profiles.
 Scroll down to the bottom where you see Custom Formats.
 
-Set the 'BR-DISK' custom score to '-1'.
+Set the `BR-DISK` custom score to `-1`.
 
 ![](https://i.postimg.cc/bNb4MkG2/image.png)
 
