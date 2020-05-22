@@ -91,7 +91,7 @@ Radarr provides a wide range of predefined templates. They are explained below a
 
 **Description:** This custom format matches any releases that are encoded with the x264 (sometimes called h264) codec.
 
-**Usage:** This format is useful, if you have a lot of older devices that struggle with the new x265 codec and you thus want Radarr to upgrade all movies to x264.
+**Usage:** This format is useful, if you have a lot of older devices that struggle with the new x265 codec and you want Radarr to upgrade all movies to x264.
 
 ### x265
 
