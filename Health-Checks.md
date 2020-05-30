@@ -15,6 +15,8 @@ This should only happen on linux hosts.  To remedy, download the correct build f
 
 Delete your existing binaries and replace with the contents of the `.tar.gz` you just downloaded.  Update your startup script to call `Radarr` instead of `mono --debug Radarr.exe`
 
+If Radarr doesn't start make sure you have the dependencies listed [here](https://docs.microsoft.com/en-us/dotnet/core/install/dependencies?tabs=netcore31&pivots=os-linux) installed.
+
 #### New update is available ####
 
 Rejoice, the developers have released a new update. This generally means awesome new features and squashed piles of bugs (right?).
