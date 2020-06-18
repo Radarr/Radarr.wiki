@@ -28,6 +28,10 @@ Website: http://www.prowlapp.com/
 
 If you're using Gmail and have 2-factor authentication enabled you need to use an App Specific password: https://support.google.com/accounts/answer/185833
 
+### Telegram
+
+Website: https://telegram.org/
+
 ## Media Centers
  
 ### Kodi (XBMC)
