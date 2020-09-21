@@ -1,3 +1,5 @@
+**NOTE:** This way, if one instance installs an update, both instances will shutdown and only the one with the update will start up again. The update closes all radarr.exe and radarr.console.exe. You have to write a script which checks both instances in an interval and start the one which is down.
+
 # Install Multiple Instances of Radarr on Windows #
 This guide will show you how to have multiple instances running on Windows utilizing only one installation of Radarr.
 
