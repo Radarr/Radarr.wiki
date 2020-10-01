@@ -22,7 +22,7 @@
 * [[Custom Post Processing Scripts]]
 * [[Built In Qualities]]
 * [[Custom Formats]]
-* [[Multiple Instances on Windows]]
+* [[Installing Multiple Instances of Radarr on Windows]]
 * [[Supported NetImports]]
 * [[Supported Notifications]]
 * [[Reverse Proxy]]
