@@ -97,7 +97,6 @@ Search for one or more movies
 Required:
 
 `movieIds (int[])` - one or more episodeIds in an array
-__Not 100% sure on this command variable__
 
 ---
 
