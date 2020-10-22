@@ -113,7 +113,7 @@ $instances = @(
     }
     # If needed you can add more instances here...
     # [pscustomobject]@{   # Instance 3
-        # Name='Radarr-3D';    # (string) Service or Task name (default: Radarr-V3)
+        # Name='Radarr-3D';    # (string) Service or Task name (default: Radarr-3D)
         # IP='192.168.178.12'; # (string) Server IP where Radarr runs (default: 192.168.178.12)
         # Port='7875';         # (string) Server Port where Radarr runs (default: 7875)
     # }
