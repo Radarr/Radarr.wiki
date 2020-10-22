@@ -73,10 +73,10 @@ Adjust ur pathes, ip, ports and scheduled task names.
 RadarrInstancesChecker.ps1
 ```
 ################################################################################################
-###  RadarrInstancesChecker.ps1                                                              ###
+### RadarrInstancesChecker.ps1                                                               ###
 ################################################################################################
 ### Keeps multiple Radarr Instances up by checking the port                                  ###
-### Please use Radarr Discord or Reddit for support!                                         ###
+### Please use Radarr´s Discord or Reddit for support!                                       ###
 ### https://github.com/Radarr/Radarr/wiki/Installing-Multiple-Instances-of-Radarr-on-Windows ###
 ################################################################################################
 ### Version: 1.1                                                                             ###
