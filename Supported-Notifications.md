@@ -1,8 +1,19 @@
 ## Notifications
 
-### Pushalot
+### [Boxcar](https://boxcar.io/)
 
-Website: https://pushalot.com/
+### [Discord](https://discord.com/)
+
+### [DiscordNotifer.com](https://discordnotifier.com/)
+
+### Email
+
+If you're using Gmail and have 2-factor authentication enabled you need to use an App Specific password: https://support.google.com/accounts/answer/185833
+
+### [Embry](https://emby.media/)
+
+
+### [Pushalot](https://pushalot.com/)
 
 ### PushBullet
 
@@ -16,17 +27,14 @@ Website: http://www.notifymyandroid.com/
 
 Website: https://pushover.net/
 
-### Growl
+### [Growl](http://growl.info/) 
 
-Website: http://growl.info/
+Legacy v0.2 only
 
 ### Prowl
 
 Website: http://www.prowlapp.com/
 
-### Email
-
-If you're using Gmail and have 2-factor authentication enabled you need to use an App Specific password: https://support.google.com/accounts/answer/185833
 
 ### Telegram
 
@@ -48,5 +56,3 @@ Website: https://plex.tv/
 
 ## Others
 
-# CustomScript
-See https://github.com/Radarr/Radarr/wiki/Custom-Post-Processing-Scripts for more info.
