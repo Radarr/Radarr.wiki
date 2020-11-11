@@ -152,3 +152,6 @@ if you've happened to upgrade without locking sqlite then check `/var/cache/pkg/
 pkg install -f /var/cache/pkg/<sqlite-pkg-name>.tgz
 pkg lock sqlite3
 ```
+
+### Docker ###
+https://github.com/Radarr/Radarr/wiki/Docker
